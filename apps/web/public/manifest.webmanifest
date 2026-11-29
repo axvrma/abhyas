@@ -1,0 +1,28 @@
+{
+  "name": "Abhyas — Personal Engineering Mastery OS",
+  "short_name": "Abhyas",
+  "description": "Master the pattern. Master the problem. Private DSA & senior engineering interview preparation OS.",
+  "theme_color": "#090b0f",
+  "background_color": "#090b0f",
+  "display": "standalone",
+  "scope": "/",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

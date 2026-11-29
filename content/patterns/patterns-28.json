@@ -1,0 +1,3598 @@
+[
+  {
+    "number": 1,
+    "slug": "two-pointers",
+    "title": "Two Pointers",
+    "originalTitle": "Pattern: Two Pointers",
+    "isConventionalPattern": true,
+    "description": "This method uses two pointers to traverse an array or a list from different ends or directions.",
+    "usage": "It's particularly useful for ordered data structures, where we can make intelligent decisions based on the position of the pointers.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction",
+        "title": "Introduction",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Pair with Target Sum (easy) [LeetCode](https://leetcode.com/problems/two-sum/)",
+        "title": "Pair with Target Sum",
+        "canonicalSlug": "two-sum",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/two-sum/",
+            "label": "LeetCode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Remove Duplicates (easy) [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) [LeetCode](https://leetcode.com/problems/find-the-duplicate-number/) [LeetCode](https://leetcode.com/problems/duplicate-zeros/)",
+        "title": "Remove Duplicates",
+        "canonicalSlug": "remove-duplicates",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/",
+            "label": "LeetCode"
+          },
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/",
+            "label": "LeetCode"
+          },
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/",
+            "label": "LeetCode"
+          },
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/find-the-duplicate-number/",
+            "label": "LeetCode"
+          },
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/duplicate-zeros/",
+            "label": "LeetCode"
+          }
+        ],
+        "needsReview": true
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Squaring a Sorted Array (easy) [LeetCode](https://leetcode.com/problems/squares-of-a-sorted-array/)",
+        "title": "Squaring a Sorted Array",
+        "canonicalSlug": "squares-of-a-sorted-array",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+            "label": "LeetCode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Triplet Sum to Zero (medium) [LeetCode](https://leetcode.com/problems/3sum/)",
+        "title": "Triplet Sum to Zero",
+        "canonicalSlug": "3sum",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/3sum/",
+            "label": "LeetCode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Triplet Sum Close to Target (medium) [LeetCode](https://leetcode.com/problems/3sum-closest/)",
+        "title": "Triplet Sum Close to Target",
+        "canonicalSlug": "3sum-closest",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/3sum-closest/",
+            "label": "LeetCode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 7,
+        "rawLine": "7. Triplets with Smaller Sum (medium) [LintCode](https://www.lintcode.com/problem/3sum-smaller/description)",
+        "title": "Triplets with Smaller Sum",
+        "canonicalSlug": "triplets-with-smaller-sum",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LintCode",
+            "url": "https://lintcode.com/problem/3sum-smaller/description/",
+            "label": "LintCode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 8,
+        "rawLine": "8. Subarrays with Product Less than a Target (medium) [LeetCode](https://leetcode.com/problems/subarray-product-less-than-k/)",
+        "title": "Subarrays with Product Less than a Target",
+        "canonicalSlug": "subarray-product-less-than-k",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/subarray-product-less-than-k/",
+            "label": "LeetCode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 9,
+        "rawLine": "9. Dutch National Flag Problem (medium) [CoderByte](https://coderbyte.com/algorithm/dutch-national-flag-sorting-problem)",
+        "title": "Dutch National Flag Problem",
+        "canonicalSlug": "dutch-national-flag-problem",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "CoderByte",
+            "url": "https://coderbyte.com/algorithm/dutch-national-flag-sorting-problem/",
+            "label": "CoderByte"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 10,
+        "rawLine": "10. Problem Challenge 1: Quadruple Sum to Target (medium) [Leetcode](https://leetcode.com/problems/4sum/)",
+        "title": "Quadruple Sum to Target",
+        "canonicalSlug": "4sum",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/4sum/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 11,
+        "rawLine": "11. Problem Challenge 2: Comparing Strings containing Backspaces (medium) [Leetcode](https://leetcode.com/problems/backspace-string-compare/)",
+        "title": "Comparing Strings containing Backspaces",
+        "canonicalSlug": "backspace-string-compare",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/backspace-string-compare/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 12,
+        "rawLine": "12. Problem Challenge 3: Minimum Window Sort (medium) [Leetcode](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/) [Ideserve](https://www.ideserve.co.in/learn/minimum-length-subarray-sorting-which-results-in-sorted-array)",
+        "title": "Minimum Window Sort",
+        "canonicalSlug": "shortest-unsorted-continuous-subarray",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/shortest-unsorted-continuous-subarray/",
+            "label": "Leetcode"
+          },
+          {
+            "platform": "External",
+            "url": "https://ideserve.co.in/learn/minimum-length-subarray-sorting-which-results-in-sorted-array/",
+            "label": "Ideserve"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "slug": "fast-and-slow-pointers",
+    "title": "Fast and Slow Pointers",
+    "originalTitle": "Pattern: Fast & Slow pointers",
+    "isConventionalPattern": true,
+    "description": "In this method, two pointers move at different speeds in a data structure.",
+    "usage": "It is commonly used to detect cycles in a structure, find middle elements, or to solve other specific problems related to linked lists.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction [emre.me](https://emre.me/coding-patterns/fast-slow-pointers/)",
+        "title": "Introduction",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [
+          {
+            "platform": "External",
+            "url": "https://emre.me/coding-patterns/fast-slow-pointers/",
+            "label": "emre.me"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. LinkedList Cycle (easy) [Leetcode](https://leetcode.com/problems/linked-list-cycle/)",
+        "title": "LinkedList Cycle",
+        "canonicalSlug": "linked-list-cycle",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/linked-list-cycle/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Start of LinkedList Cycle (medium) [Leetcode](https://leetcode.com/problems/linked-list-cycle-ii/)",
+        "title": "Start of LinkedList Cycle",
+        "canonicalSlug": "linked-list-cycle-ii",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/linked-list-cycle-ii/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Happy Number (medium) [Leetcode](https://leetcode.com/problems/happy-number/)",
+        "title": "Happy Number",
+        "canonicalSlug": "happy-number",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/happy-number/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Middle of the LinkedList (easy) [Leetcode](https://leetcode.com/problems/middle-of-the-linked-list/)",
+        "title": "Middle of the LinkedList",
+        "canonicalSlug": "middle-of-the-linked-list",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Problem Challenge 1: Palindrome LinkedList (medium) [Leetcode](https://leetcode.com/problems/palindrome-linked-list/)",
+        "title": "Palindrome LinkedList",
+        "canonicalSlug": "palindrome-linked-list",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/palindrome-linked-list/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 7,
+        "rawLine": "7. Problem Challenge 2: Rearrange a LinkedList (medium) [Leetcode](https://leetcode.com/problems/reorder-list/)",
+        "title": "Rearrange a LinkedList",
+        "canonicalSlug": "reorder-list",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/reorder-list/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 8,
+        "rawLine": "8. Problem Challenge 3: Cycle in a Circular Array (hard) [Leetcode](https://leetcode.com/problems/circular-array-loop/)",
+        "title": "Cycle in a Circular Array",
+        "canonicalSlug": "circular-array-loop",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/circular-array-loop/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "slug": "sliding-window",
+    "title": "Sliding Window",
+    "originalTitle": "Pattern: Sliding Window",
+    "isConventionalPattern": true,
+    "description": "This pattern involves creating a 'window' into the data structure and then moving that window around to gather specific information.",
+    "usage": "Mostly used in array or list-based problems where you need to find a contiguous subset that fulfills certain conditions.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction",
+        "title": "Introduction",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Maximum Sum Subarray of Size K (easy)",
+        "title": "Maximum Sum Subarray of Size K",
+        "canonicalSlug": "maximum-sum-subarray-of-size-k",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Smallest Subarray with a given sum (easy) [Educative.io](https://www.educative.io/courses/grokking-the-coding-interview/7XMlMEQPnnQ)",
+        "title": "Smallest Subarray with a given sum",
+        "canonicalSlug": "smallest-subarray-with-a-given-sum",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "Educative",
+            "url": "https://educative.io/courses/grokking-the-coding-interview/7XMlMEQPnnQ/",
+            "label": "Educative.io"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Longest Substring with K Distinct Characters (medium) [Educative.io](https://www.educative.io/courses/grokking-the-coding-interview/YQQwQMWLx80)",
+        "title": "Longest Substring with K Distinct Characters",
+        "canonicalSlug": "longest-substring-with-k-distinct-characters",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "Educative",
+            "url": "https://educative.io/courses/grokking-the-coding-interview/YQQwQMWLx80/",
+            "label": "Educative.io"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Fruits into Baskets (medium) [LeetCode](https://leetcode.com/problems/fruit-into-baskets/)",
+        "title": "Fruits into Baskets",
+        "canonicalSlug": "fruit-into-baskets",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/fruit-into-baskets/",
+            "label": "LeetCode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. No-repeat Substring (hard) [LeetCode](https://leetcode.com/problems/longest-substring-without-repeating-characters/)",
+        "title": "No-repeat Substring",
+        "canonicalSlug": "longest-substring-without-repeating-characters",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+            "label": "LeetCode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 7,
+        "rawLine": "7. Longest Substring with Same Letters after Replacement (hard) [LeetCode](https://leetcode.com/problems/longest-repeating-character-replacement/)",
+        "title": "Longest Substring with Same Letters after Replacement",
+        "canonicalSlug": "longest-repeating-character-replacement",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+            "label": "LeetCode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 8,
+        "rawLine": "8. Longest Subarray with Ones after Replacement (hard) [LeetCode](https://leetcode.com/problems/max-consecutive-ones-iii/)",
+        "title": "Longest Subarray with Ones after Replacement",
+        "canonicalSlug": "max-consecutive-ones-iii",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+            "label": "LeetCode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 9,
+        "rawLine": "9. Problem Challenge 1: Permutation in a String (hard) [Leetcode](https://leetcode.com/problems/permutation-in-string/)",
+        "title": "Permutation in a String",
+        "canonicalSlug": "permutation-in-string",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/permutation-in-string/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 10,
+        "rawLine": "10. Problem Challenge 2: String Anagrams (hard) [Leetcode](https://leetcode.com/problems/find-all-anagrams-in-a-string/)",
+        "title": "String Anagrams",
+        "canonicalSlug": "find-all-anagrams-in-a-string",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 11,
+        "rawLine": "11. Problem Challenge 3: Smallest Window containing Substring (hard) [Leetcode](https://leetcode.com/problems/minimum-window-substring/)",
+        "title": "Smallest Window containing Substring",
+        "canonicalSlug": "minimum-window-substring",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/minimum-window-substring/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 12,
+        "rawLine": "12. Problem Challenge 4: Words Concatenation (hard) [Leetcode](https://leetcode.com/problems/substring-with-concatenation-of-all-words/)",
+        "title": "Words Concatenation",
+        "canonicalSlug": "substring-with-concatenation-of-all-words",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/substring-with-concatenation-of-all-words/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "slug": "merge-intervals",
+    "title": "Merge Intervals",
+    "originalTitle": "Pattern: Merge Intervals",
+    "isConventionalPattern": true,
+    "description": "This pattern involves merging overlapping intervals.",
+    "usage": "Often used in problems involving time intervals, ranges, or sequences.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction [Educative.io](https://www.educative.io/courses/grokking-the-coding-interview/3YVYvogqXpA)",
+        "title": "Introduction",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [
+          {
+            "platform": "Educative",
+            "url": "https://educative.io/courses/grokking-the-coding-interview/3YVYvogqXpA/",
+            "label": "Educative.io"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Merge Intervals (medium) [Educative.io](https://www.educative.io/courses/grokking-the-coding-interview/3jyVPKRA8yx)",
+        "title": "Merge Intervals",
+        "canonicalSlug": "merge-intervals",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "Educative",
+            "url": "https://educative.io/courses/grokking-the-coding-interview/3jyVPKRA8yx/",
+            "label": "Educative.io"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Insert Interval (medium) [Educative.io](https://www.educative.io/courses/grokking-the-coding-interview/3jKlyNMJPEM)",
+        "title": "Insert Interval",
+        "canonicalSlug": "insert-interval",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "Educative",
+            "url": "https://educative.io/courses/grokking-the-coding-interview/3jKlyNMJPEM/",
+            "label": "Educative.io"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Intervals Intersection (medium) [Educative.io](https://www.educative.io/courses/grokking-the-coding-interview/JExVVqRAN9D)",
+        "title": "Intervals Intersection",
+        "canonicalSlug": "intervals-intersection",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "Educative",
+            "url": "https://educative.io/courses/grokking-the-coding-interview/JExVVqRAN9D/",
+            "label": "Educative.io"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Conflicting Appointments (medium) [Geeksforgeeks](https://www.geeksforgeeks.org/check-if-any-two-intervals-overlap-among-a-given-set-of-intervals/)",
+        "title": "Conflicting Appointments",
+        "canonicalSlug": "conflicting-appointments",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "GeeksforGeeks",
+            "url": "https://geeksforgeeks.org/check-if-any-two-intervals-overlap-among-a-given-set-of-intervals/",
+            "label": "Geeksforgeeks"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Problem Challenge 1: Minimum Meeting Rooms (hard) [Lintcode](https://www.lintcode.com/problem/meeting-rooms-ii/)",
+        "title": "Minimum Meeting Rooms",
+        "canonicalSlug": "meeting-rooms-ii",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LintCode",
+            "url": "https://lintcode.com/problem/meeting-rooms-ii/",
+            "label": "Lintcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 7,
+        "rawLine": "7. Problem Challenge 2: Maximum CPU Load (hard) [Geeksforgeeks](https://www.geeksforgeeks.org/maximum-cpu-load-from-the-given-list-of-jobs/)",
+        "title": "Maximum CPU Load",
+        "canonicalSlug": "maximum-cpu-load",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "GeeksforGeeks",
+            "url": "https://geeksforgeeks.org/maximum-cpu-load-from-the-given-list-of-jobs/",
+            "label": "Geeksforgeeks"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 8,
+        "rawLine": "8. Problem Challenge 3: Employee Free Time (hard) [CoderTrain](https://www.codertrain.co/employee-free-time)",
+        "title": "Employee Free Time",
+        "canonicalSlug": "employee-free-time",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "External",
+            "url": "https://codertrain.co/employee-free-time/",
+            "label": "CoderTrain"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "slug": "cyclic-sort",
+    "title": "Cyclic Sort",
+    "originalTitle": "Pattern: Cyclic Sort",
+    "isConventionalPattern": true,
+    "description": "This pattern involves sorting an array containing numbers in a given range.",
+    "usage": "It's useful in situations where the data involves a finite range of natural numbers.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction [emre.me](https://emre.me/coding-patterns/cyclic-sort/)",
+        "title": "Introduction",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [
+          {
+            "platform": "External",
+            "url": "https://emre.me/coding-patterns/cyclic-sort/",
+            "label": "emre.me"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Cyclic Sort (easy) [Geeksforgeeks](https://www.geeksforgeeks.org/sort-an-array-which-contain-1-to-n-values-in-on-using-cycle-sort/)",
+        "title": "Cyclic Sort",
+        "canonicalSlug": "cyclic-sort",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "GeeksforGeeks",
+            "url": "https://geeksforgeeks.org/sort-an-array-which-contain-1-to-n-values-in-on-using-cycle-sort/",
+            "label": "Geeksforgeeks"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Find the Missing Number (easy) [Leetcode](https://leetcode.com/problems/missing-number/)",
+        "title": "Find the Missing Number",
+        "canonicalSlug": "missing-number",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/missing-number/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Find all Missing Numbers (easy) [Leetcode](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/)",
+        "title": "Find all Missing Numbers",
+        "canonicalSlug": "find-all-numbers-disappeared-in-an-array",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Find the Duplicate Number (easy) [Leetcode](https://leetcode.com/problems/find-the-duplicate-number/)",
+        "title": "Find the Duplicate Number",
+        "canonicalSlug": "find-the-duplicate-number",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/find-the-duplicate-number/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Find all Duplicate Numbers (easy) [Leetcode](https://leetcode.com/problems/find-all-duplicates-in-an-array/)",
+        "title": "Find all Duplicate Numbers",
+        "canonicalSlug": "find-all-duplicates-in-an-array",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/find-all-duplicates-in-an-array/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 7,
+        "rawLine": "7. Problem Challenge 1: Find the Corrupt Pair (easy) [TheCodingSimplified](https://thecodingsimplified.com/find-currupt-pair/)",
+        "title": "Find the Corrupt Pair",
+        "canonicalSlug": "find-the-corrupt-pair",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "External",
+            "url": "https://thecodingsimplified.com/find-currupt-pair/",
+            "label": "TheCodingSimplified"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 8,
+        "rawLine": "8. Problem Challenge 2: Find the Smallest Missing Positive Number (medium) [Leetcode](https://leetcode.com/problems/first-missing-positive/)",
+        "title": "Find the Smallest Missing Positive Number",
+        "canonicalSlug": "first-missing-positive",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/first-missing-positive/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 9,
+        "rawLine": "9. Problem Challenge 3: Find the First K Missing Positive Numbers (hard) [TheCodingSimplified](https://thecodingsimplified.com/find-the-first-k-missing-positive-number/)",
+        "title": "Find the First K Missing Positive Numbers",
+        "canonicalSlug": "find-the-first-k-missing-positive-numbers",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "External",
+            "url": "https://thecodingsimplified.com/find-the-first-k-missing-positive-number/",
+            "label": "TheCodingSimplified"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "slug": "in-place-reversal-of-a-linked-list",
+    "title": "In-place Reversal of a Linked List",
+    "originalTitle": "Pattern: In-place Reversal of a LinkedList",
+    "isConventionalPattern": true,
+    "description": "This pattern involves reversing elements of a linked list in-place.",
+    "usage": "It's generally used when reversing a sequence without using extra space.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction [emre.me](https://emre.me/coding-patterns/in-place-reversal-of-a-linked-list/)",
+        "title": "Introduction",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [
+          {
+            "platform": "External",
+            "url": "https://emre.me/coding-patterns/in-place-reversal-of-a-linked-list/",
+            "label": "emre.me"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Reverse a LinkedList (easy) [Leetcode](https://leetcode.com/problems/reverse-linked-list/)",
+        "title": "Reverse a LinkedList",
+        "canonicalSlug": "reverse-linked-list",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/reverse-linked-list/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Reverse a Sub-list (medium) [Leetcode](https://leetcode.com/problems/reverse-linked-list-ii/)",
+        "title": "Reverse a Sub-list",
+        "canonicalSlug": "reverse-linked-list-ii",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/reverse-linked-list-ii/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Reverse every K-element Sub-list (medium) [Leetcode](https://leetcode.com/problems/reverse-nodes-in-k-group/)",
+        "title": "Reverse every K-element Sub-list",
+        "canonicalSlug": "reverse-nodes-in-k-group",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Problem Challenge 1: Reverse alternating K-element Sub-list (medium) [Geeksforgeeks](https://www.geeksforgeeks.org/reverse-alternate-k-nodes-in-a-singly-linked-list/)",
+        "title": "Reverse alternating K-element Sub-list",
+        "canonicalSlug": "reverse-alternating-k-element-sub-list",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "GeeksforGeeks",
+            "url": "https://geeksforgeeks.org/reverse-alternate-k-nodes-in-a-singly-linked-list/",
+            "label": "Geeksforgeeks"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Problem Challenge 2: Rotate a LinkedList (medium) [Leetcode](https://leetcode.com/problems/rotate-list/)",
+        "title": "Rotate a LinkedList",
+        "canonicalSlug": "rotate-list",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/rotate-list/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "slug": "stack",
+    "title": "Stack",
+    "originalTitle": "Pattern: Stack",
+    "isConventionalPattern": true,
+    "description": "Stack algorithmic category from the 28-category pattern library.",
+    "usage": "Apply Stack when problem constraints match its recognition signals.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction to Stack (Operations, Implementation, Applications)",
+        "title": "Introduction to Stack (Operations, Implementation, Applications)",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Balanced Parentheses [Leetcode](https://leetcode.com/problems/valid-parentheses/description/)",
+        "title": "Balanced Parentheses",
+        "canonicalSlug": "valid-parentheses",
+        "itemType": "PROBLEM",
+        "difficulty": "UNKNOWN",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/valid-parentheses/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Reverse a String",
+        "title": "Reverse a String",
+        "canonicalSlug": "reverse-a-string",
+        "itemType": "PROBLEM",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Decimal to Binary Conversion",
+        "title": "Decimal to Binary Conversion",
+        "canonicalSlug": "decimal-to-binary-conversion",
+        "itemType": "PROBLEM",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Next Greater Element [Leetcode - I](https://leetcode.com/problems/next-greater-element-i/) [Leetcode -II](https://leetcode.com/problems/next-greater-element-ii/) [Leetcode - III (Hard)](https://leetcode.com/problems/next-greater-element-iv/)",
+        "title": "Next Greater Element",
+        "canonicalSlug": "next-greater-element",
+        "itemType": "PROBLEM",
+        "difficulty": "UNKNOWN",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/next-greater-element-i/",
+            "label": "Leetcode - I"
+          },
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/next-greater-element-ii/",
+            "label": "Leetcode -II"
+          },
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/next-greater-element-iv/",
+            "label": "Leetcode - III (Hard)"
+          }
+        ],
+        "needsReview": true
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Sorting a Stack",
+        "title": "Sorting a Stack",
+        "canonicalSlug": "sorting-a-stack",
+        "itemType": "PROBLEM",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 7,
+        "rawLine": "7. Simplify Path [Leetcode](https://leetcode.com/problems/simplify-path/)",
+        "title": "Simplify Path",
+        "canonicalSlug": "simplify-path",
+        "itemType": "PROBLEM",
+        "difficulty": "UNKNOWN",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/simplify-path/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "slug": "monotonic-stack",
+    "title": "Monotonic Stack",
+    "originalTitle": "Pattern: Monotonic Stack",
+    "isConventionalPattern": true,
+    "description": "This pattern involves using a stack to maintain a monotonic (either entirely non-increasing or non-decreasing) order of elements.",
+    "usage": "It's often used for solving problems where you need to find the next greater or smaller elements.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction to Monotonic Stack",
+        "title": "Introduction to Monotonic Stack",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Next Greater Element (easy) [Leetcode - I](https://leetcode.com/problems/next-greater-element-i/) [Leetcode -II](https://leetcode.com/problems/next-greater-element-ii/) [Leetcode - III (Hard)](https://leetcode.com/problems/next-greater-element-iv/)",
+        "title": "Next Greater Element",
+        "canonicalSlug": "next-greater-element",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/next-greater-element-i/",
+            "label": "Leetcode - I"
+          },
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/next-greater-element-ii/",
+            "label": "Leetcode -II"
+          },
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/next-greater-element-iv/",
+            "label": "Leetcode - III (Hard)"
+          }
+        ],
+        "needsReview": true
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Daily Temperatures (easy) [Leetcode](https://leetcode.com/problems/daily-temperatures/)",
+        "title": "Daily Temperatures",
+        "canonicalSlug": "daily-temperatures",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/daily-temperatures/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Remove Nodes From Linked List (easy) [Leetcode](https://leetcode.com/problems/remove-nodes-from-linked-list/)",
+        "title": "Remove Nodes From Linked List",
+        "canonicalSlug": "remove-nodes-from-linked-list",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/remove-nodes-from-linked-list/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Remove All Adjacent Duplicates In String (easy) [Leetcode](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/)",
+        "title": "Remove All Adjacent Duplicates In String",
+        "canonicalSlug": "remove-all-adjacent-duplicates-in-string",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Remove All Adjacent Duplicates in String II (medium) [Leetcode](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii/)",
+        "title": "Remove All Adjacent Duplicates in String II",
+        "canonicalSlug": "remove-all-adjacent-duplicates-in-string-ii",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 7,
+        "rawLine": "7. Remove K Digits (hard) [Leetcode](https://leetcode.com/problems/remove-k-digits/)",
+        "title": "Remove K Digits",
+        "canonicalSlug": "remove-k-digits",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/remove-k-digits/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "slug": "hash-maps",
+    "title": "Hash Maps",
+    "originalTitle": "Pattern: Hash Maps",
+    "isConventionalPattern": true,
+    "description": "Hash Maps algorithmic category from the 28-category pattern library.",
+    "usage": "Apply Hash Maps when problem constraints match its recognition signals.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction (Hashing, Hash Tables, Issues)",
+        "title": "Introduction (Hashing, Hash Tables, Issues)",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. First Non-repeating Character (easy) [Leetcode](https://leetcode.com/problems/first-unique-character-in-a-string/)",
+        "title": "First Non-repeating Character",
+        "canonicalSlug": "first-unique-character-in-a-string",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Largest Unique Number (easy) [Leetcode+](https://leetcode.com/problems/largest-unique-number/)",
+        "title": "Largest Unique Number",
+        "canonicalSlug": "largest-unique-number",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/largest-unique-number/",
+            "label": "Leetcode+"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Maximum Number of Balloons (easy) [Leetcode](https://leetcode.com/problems/maximum-number-of-balloons/)",
+        "title": "Maximum Number of Balloons",
+        "canonicalSlug": "maximum-number-of-balloons",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/maximum-number-of-balloons/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Longest Palindrome(easy) [Leetcode](https://leetcode.com/problems/longest-palindrome/)",
+        "title": "Longest Palindrome",
+        "canonicalSlug": "longest-palindrome",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/longest-palindrome/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Ransom Note (easy) [Leetcode](https://leetcode.com/problems/ransom-note/)",
+        "title": "Ransom Note",
+        "canonicalSlug": "ransom-note",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/ransom-note/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "slug": "tree-breadth-first-search",
+    "title": "Tree Breadth First Search",
+    "originalTitle": "Pattern: Tree Breadth First Search",
+    "isConventionalPattern": true,
+    "description": "This pattern involves level-by-level traversal of a tree.",
+    "usage": "It's used when we need to traverse a tree or graph in a level-by-level (breadth-first) manner.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction",
+        "title": "Introduction",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Binary Tree Level Order Traversal (easy) [Leetcode](https://leetcode.com/problems/binary-tree-level-order-traversal/)",
+        "title": "Binary Tree Level Order Traversal",
+        "canonicalSlug": "binary-tree-level-order-traversal",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Reverse Level Order Traversal (easy) [Leetcode](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/)",
+        "title": "Reverse Level Order Traversal",
+        "canonicalSlug": "binary-tree-level-order-traversal-ii",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/binary-tree-level-order-traversal-ii/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Zigzag Traversal (medium) [Leetcode](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/)",
+        "title": "Zigzag Traversal",
+        "canonicalSlug": "binary-tree-zigzag-level-order-traversal",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Level Averages in a Binary Tree (easy) [Leetcode](https://leetcode.com/problems/average-of-levels-in-binary-tree/)",
+        "title": "Level Averages in a Binary Tree",
+        "canonicalSlug": "average-of-levels-in-binary-tree",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/average-of-levels-in-binary-tree/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Minimum Depth of a Binary Tree (easy) [Leetcode](https://leetcode.com/problems/minimum-depth-of-binary-tree/)",
+        "title": "Minimum Depth of a Binary Tree",
+        "canonicalSlug": "minimum-depth-of-binary-tree",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/minimum-depth-of-binary-tree/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 7,
+        "rawLine": "7. Maximum Depth of a Binary Tree (easy) [Leetcode](https://leetcode.com/problems/maximum-depth-of-binary-tree/)",
+        "title": "Maximum Depth of a Binary Tree",
+        "canonicalSlug": "maximum-depth-of-binary-tree",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 8,
+        "rawLine": "8. Level Order Successor (easy) [Geeksforgeeks](https://www.geeksforgeeks.org/level-order-successor-of-a-node-in-binary-tree/)",
+        "title": "Level Order Successor",
+        "canonicalSlug": "level-order-successor",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "GeeksforGeeks",
+            "url": "https://geeksforgeeks.org/level-order-successor-of-a-node-in-binary-tree/",
+            "label": "Geeksforgeeks"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 9,
+        "rawLine": "9. Connect Level Order Siblings (medium) [Leetcode](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/)",
+        "title": "Connect Level Order Siblings",
+        "canonicalSlug": "populating-next-right-pointers-in-each-node",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 10,
+        "rawLine": "10. Problem Challenge 1: Connect All Level Order Siblings (medium) [Educative](https://www.educative.io/m/connect-all-siblings)",
+        "title": "Connect All Level Order Siblings",
+        "canonicalSlug": "connect-all-level-order-siblings",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "Educative",
+            "url": "https://educative.io/m/connect-all-siblings/",
+            "label": "Educative"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 11,
+        "rawLine": "11. Problem Challenge 2: Right View of a Binary Tree (easy) [Leetcode](https://leetcode.com/problems/binary-tree-right-side-view/)",
+        "title": "Right View of a Binary Tree",
+        "canonicalSlug": "binary-tree-right-side-view",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/binary-tree-right-side-view/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "slug": "tree-depth-first-search",
+    "title": "Tree Depth First Search",
+    "originalTitle": "Pattern: Tree Depth First Search",
+    "isConventionalPattern": true,
+    "description": "This pattern involves traversing a tree or graph depth-wise before visiting siblings or neighbors.",
+    "usage": "It's used when you need to search deeper into a tree/graph first before going across.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction",
+        "title": "Introduction",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Binary Tree Path Sum (easy) [Leetcode](https://leetcode.com/problems/path-sum/)",
+        "title": "Binary Tree Path Sum",
+        "canonicalSlug": "path-sum",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/path-sum/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. All Paths for a Sum (medium) [Leetcode](https://leetcode.com/problems/path-sum-iii/)",
+        "title": "All Paths for a Sum",
+        "canonicalSlug": "path-sum-iii",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/path-sum-iii/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Sum of Path Numbers (medium) [Leetcode](https://leetcode.com/problems/sum-root-to-leaf-numbers/)",
+        "title": "Sum of Path Numbers",
+        "canonicalSlug": "sum-root-to-leaf-numbers",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/sum-root-to-leaf-numbers/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Path With Given Sequence (medium) [Geeksforgeeks](https://www.geeksforgeeks.org/check-root-leaf-path-given-sequence/)",
+        "title": "Path With Given Sequence",
+        "canonicalSlug": "path-with-given-sequence",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "GeeksforGeeks",
+            "url": "https://geeksforgeeks.org/check-root-leaf-path-given-sequence/",
+            "label": "Geeksforgeeks"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Count Paths for a Sum (medium) [Leetcode](https://leetcode.com/problems/path-sum-iii/)",
+        "title": "Count Paths for a Sum",
+        "canonicalSlug": "path-sum-iii",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/path-sum-iii/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 7,
+        "rawLine": "7. Problem Challenge 1: Tree Diameter (medium) [Leetcode](https://leetcode.com/problems/diameter-of-binary-tree/)",
+        "title": "Tree Diameter",
+        "canonicalSlug": "diameter-of-binary-tree",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 8,
+        "rawLine": "8. Problem Challenge 2: Path with Maximum Sum (hard) [Leetcode](https://leetcode.com/problems/binary-tree-maximum-path-sum/)",
+        "title": "Path with Maximum Sum",
+        "canonicalSlug": "binary-tree-maximum-path-sum",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "slug": "graphs",
+    "title": "Graphs",
+    "originalTitle": "Pattern: Graphs",
+    "isConventionalPattern": true,
+    "description": "Graphs algorithmic category from the 28-category pattern library.",
+    "usage": "Apply Graphs when problem constraints match its recognition signals.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction to Graph (Representations, Abstract Data Type (ADT))",
+        "title": "Introduction to Graph (Representations, Abstract Data Type (ADT))",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Graph Traversal: Depth First Search(DFS)",
+        "title": "Graph Traversal: Depth First Search(DFS)",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Graph Traversal: Breadth First Search (BFS)",
+        "title": "Graph Traversal: Breadth First Search (BFS)",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Find if Path Exists in Graph(easy) [Leetcode](https://leetcode.com/problems/find-if-path-exists-in-graph/)",
+        "title": "Find if Path Exists in Graph",
+        "canonicalSlug": "find-if-path-exists-in-graph",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Number of Provinces (medium) [Leetcode](https://leetcode.com/problems/number-of-provinces/)",
+        "title": "Number of Provinces",
+        "canonicalSlug": "number-of-provinces",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/number-of-provinces/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Minimum Number of Vertices to Reach All Nodes(medium) [Leetcode](https://leetcode.com/problems/minimum-number-of-vertices-to-reach-all-nodes/)",
+        "title": "Minimum Number of Vertices to Reach All Nodes",
+        "canonicalSlug": "minimum-number-of-vertices-to-reach-all-nodes",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/minimum-number-of-vertices-to-reach-all-nodes/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "slug": "island-matrix-traversal",
+    "title": "Island / Matrix Traversal",
+    "originalTitle": "Pattern: Island (Matrix traversal)",
+    "isConventionalPattern": true,
+    "description": "It involves traversing a matrix to find 'islands' or contiguous groups of elements.",
+    "usage": "It's generally used in grid-based problems, especially when we need to group connected elements together.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction to Island Pattern",
+        "title": "Introduction to Island Pattern",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Number of Islands (easy) [Leetcode](https://leetcode.com/problems/number-of-islands/)",
+        "title": "Number of Islands",
+        "canonicalSlug": "number-of-islands",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/number-of-islands/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Biggest Island (easy)",
+        "title": "Biggest Island",
+        "canonicalSlug": "biggest-island",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Flood Fill (easy) [Leetcode](https://leetcode.com/problems/flood-fill/)",
+        "title": "Flood Fill",
+        "canonicalSlug": "flood-fill",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/flood-fill/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Number of Closed Islands (easy) [Leetcode](https://leetcode.com/problems/number-of-closed-islands/)",
+        "title": "Number of Closed Islands",
+        "canonicalSlug": "number-of-closed-islands",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/number-of-closed-islands/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Problem Challenge 1 (easy)",
+        "title": "Island / Matrix Traversal: Problem Challenge 1",
+        "canonicalSlug": "island-matrix-traversal-challenge-6",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [],
+        "needsReview": true
+      },
+      {
+        "orderIndex": 7,
+        "rawLine": "7. Problem Challenge 2 (medium)",
+        "title": "Island / Matrix Traversal: Problem Challenge 2",
+        "canonicalSlug": "island-matrix-traversal-challenge-7",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [],
+        "needsReview": true
+      },
+      {
+        "orderIndex": 8,
+        "rawLine": "8. Problem Challenge 3 (medium)",
+        "title": "Island / Matrix Traversal: Problem Challenge 3",
+        "canonicalSlug": "island-matrix-traversal-challenge-8",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [],
+        "needsReview": true
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "slug": "two-heaps",
+    "title": "Two Heaps",
+    "originalTitle": "Pattern: Two Heaps",
+    "isConventionalPattern": true,
+    "description": "This pattern involves using two heaps to divide a set of numbers into two parts.",
+    "usage": "It's useful when you need to find median numbers in a sequence, or other similar problems.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction",
+        "title": "Introduction",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Find the Median of a Number Stream (medium) [Leetcode](https://leetcode.com/problems/find-median-from-data-stream/)",
+        "title": "Find the Median of a Number Stream",
+        "canonicalSlug": "median-from-data-stream",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Sliding Window Median (hard) [Leetcode](https://leetcode.com/problems/sliding-window-median/)",
+        "title": "Sliding Window Median",
+        "canonicalSlug": "sliding-window-median",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/sliding-window-median/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Maximize Capital (hard) [Leetcode](https://leetcode.com/problems/ipo/)",
+        "title": "Maximize Capital",
+        "canonicalSlug": "ipo",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/ipo/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. **Maximum Sum Combinations* (medium) [InterviewBit](https://www.interviewbit.com/problems/maximum-sum-combinations/)",
+        "title": "Maximum Sum Combinations*",
+        "canonicalSlug": "maximum-sum-combinations",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "InterviewBit",
+            "url": "https://interviewbit.com/problems/maximum-sum-combinations/",
+            "label": "InterviewBit"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "slug": "subsets",
+    "title": "Subsets",
+    "originalTitle": "Pattern: Subsets",
+    "isConventionalPattern": true,
+    "description": "This pattern involves generating all subsets of a set.",
+    "usage": "It's helpful for solving problems that require exploring all subsets of a given set.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction [Educative.io](https://www.educative.io/courses/grokking-the-coding-interview/R87WmWYrELz)",
+        "title": "Introduction",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [
+          {
+            "platform": "Educative",
+            "url": "https://educative.io/courses/grokking-the-coding-interview/R87WmWYrELz/",
+            "label": "Educative.io"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Subsets (easy) [Educative.io](https://www.educative.io/courses/grokking-the-coding-interview/gx2OqlvEnWG)",
+        "title": "Subsets",
+        "canonicalSlug": "subsets",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "Educative",
+            "url": "https://educative.io/courses/grokking-the-coding-interview/gx2OqlvEnWG/",
+            "label": "Educative.io"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Subsets With Duplicates (easy) [Educative.io](https://www.educative.io/courses/grokking-the-coding-interview/7npk3V3JQNr)",
+        "title": "Subsets With Duplicates",
+        "canonicalSlug": "subsets-with-duplicates",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "Educative",
+            "url": "https://educative.io/courses/grokking-the-coding-interview/7npk3V3JQNr/",
+            "label": "Educative.io"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Permutations (medium) [Educative.io](https://www.educative.io/courses/grokking-the-coding-interview/B8R83jyN3KY)",
+        "title": "Permutations",
+        "canonicalSlug": "permutations",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "Educative",
+            "url": "https://educative.io/courses/grokking-the-coding-interview/B8R83jyN3KY/",
+            "label": "Educative.io"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. String Permutations by changing case (medium)",
+        "title": "String Permutations by changing case",
+        "canonicalSlug": "string-permutations-by-changing-case",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Balanced Parentheses (hard)",
+        "title": "Balanced Parentheses",
+        "canonicalSlug": "valid-parentheses",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 7,
+        "rawLine": "7. Unique Generalized Abbreviations (hard) [Leetcode](https://leetcode.com/problems/generalized-abbreviation/)",
+        "title": "Unique Generalized Abbreviations",
+        "canonicalSlug": "generalized-abbreviation",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/generalized-abbreviation/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "slug": "modified-binary-search",
+    "title": "Modified Binary Search",
+    "originalTitle": "Pattern: Modified Binary Search",
+    "isConventionalPattern": true,
+    "description": "This is a tweaked version of the binary search algorithm.",
+    "usage": "It's used when a simple binary search isn't sufficient, like finding a number in a bitonic array.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction [Complete Pattern Theory and Solutions](binary-search/BinarySearch.md)",
+        "title": "Introduction",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [
+          {
+            "platform": "Repo",
+            "url": "binary-search/BinarySearch.md",
+            "label": "Complete Pattern Theory and Solutions"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Order-agnostic Binary Search (easy) [Geeksforgeeks](https://www.geeksforgeeks.org/order-agnostic-binary-search/)",
+        "title": "Order-agnostic Binary Search",
+        "canonicalSlug": "order-agnostic-binary-search",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "GeeksforGeeks",
+            "url": "https://geeksforgeeks.org/order-agnostic-binary-search/",
+            "label": "Geeksforgeeks"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Ceiling of a Number (medium) [Geeksforgeeks-Ceil](https://www.geeksforgeeks.org/ceiling-in-a-sorted-array/) [Geeksforgeeks-Floor](https://www.geeksforgeeks.org/floor-in-a-sorted-array/)",
+        "title": "Ceiling of a Number",
+        "canonicalSlug": "ceiling-of-a-number",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "GeeksforGeeks",
+            "url": "https://geeksforgeeks.org/ceiling-in-a-sorted-array/",
+            "label": "Geeksforgeeks-Ceil"
+          },
+          {
+            "platform": "GeeksforGeeks",
+            "url": "https://geeksforgeeks.org/floor-in-a-sorted-array/",
+            "label": "Geeksforgeeks-Floor"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Next Letter (medium) [Leetcode](https://leetcode.com/problems/find-smallest-letter-greater-than-target/)",
+        "title": "Next Letter",
+        "canonicalSlug": "find-smallest-letter-greater-than-target",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/find-smallest-letter-greater-than-target/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Number Range (medium) [Leetcode](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/)",
+        "title": "Number Range",
+        "canonicalSlug": "find-first-and-last-position-of-element-in-sorted-array",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Search in a Sorted Infinite Array (medium) [Leetcode](https://www.geeksforgeeks.org/find-position-element-sorted-array-infinite-numbers/)",
+        "title": "Search in a Sorted Infinite Array",
+        "canonicalSlug": "search-in-a-sorted-infinite-array",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "GeeksforGeeks",
+            "url": "https://geeksforgeeks.org/find-position-element-sorted-array-infinite-numbers/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 7,
+        "rawLine": "7. Minimum Difference Element (medium): Find the floor & ceil take the difference, minimum would be the ans",
+        "title": "Minimum Difference Element (medium): Find the floor & ceil take the difference, minimum would be the ans",
+        "canonicalSlug": "minimum-difference-element-medium-find-the-floor-ceil-take-the-difference-minimum-would-be-the-a",
+        "itemType": "PROBLEM",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 8,
+        "rawLine": "8. Bitonic Array Maximum (easy) [Geeksforgeeks](https://www.geeksforgeeks.org/find-the-maximum-element-in-an-array-which-is-first-increasing-and-then-decreasing/)",
+        "title": "Bitonic Array Maximum",
+        "canonicalSlug": "bitonic-array-maximum",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "GeeksforGeeks",
+            "url": "https://geeksforgeeks.org/find-the-maximum-element-in-an-array-which-is-first-increasing-and-then-decreasing/",
+            "label": "Geeksforgeeks"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 9,
+        "rawLine": "9. Problem Challenge 1: Search Bitonic Array (medium) [Leetcode](https://leetcode.com/problems/find-in-mountain-array/)",
+        "title": "Search Bitonic Array",
+        "canonicalSlug": "find-in-mountain-array",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/find-in-mountain-array/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 10,
+        "rawLine": "10. Problem Challenge 2: Search in Rotated Array (medium) [Leetcode](https://leetcode.com/problems/search-in-rotated-sorted-array/)",
+        "title": "Search in Rotated Array",
+        "canonicalSlug": "search-in-rotated-sorted-array",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 11,
+        "rawLine": "11. Problem Challenge 3: Rotation Count (medium) [Geeksforgeeks](https://www.geeksforgeeks.org/find-rotation-count-rotated-sorted-array/)",
+        "title": "Rotation Count",
+        "canonicalSlug": "rotation-count",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "GeeksforGeeks",
+            "url": "https://geeksforgeeks.org/find-rotation-count-rotated-sorted-array/",
+            "label": "Geeksforgeeks"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 12,
+        "rawLine": "12. *Search a 2D Matrix (medium) [Leetcode](https://leetcode.com/problems/search-a-2d-matrix/)",
+        "title": "Search a 2D Matrix",
+        "canonicalSlug": "search-a-2d-matrix",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 13,
+        "rawLine": "13. *Minimum Number of Days to Make m Bouquets (medium) [Leetcode](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/)",
+        "title": "Minimum Number of Days to Make m Bouquets",
+        "canonicalSlug": "minimum-number-of-days-to-make-m-bouquets",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 14,
+        "rawLine": "14. *Koko Eating Bananas (medium) [Leetcode](https://leetcode.com/problems/koko-eating-bananas/)",
+        "title": "Koko Eating Bananas",
+        "canonicalSlug": "koko-eating-bananas",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/koko-eating-bananas/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 15,
+        "rawLine": "15. *Capacity To Ship Packages Within D Days (medium) [Leetcode](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/)",
+        "title": "Capacity To Ship Packages Within D Days",
+        "canonicalSlug": "capacity-to-ship-packages-within-d-days",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 16,
+        "rawLine": "16. *Median of Two Sorted Arrays (hard) [Leetcode](https://leetcode.com/problems/median-of-two-sorted-arrays/)",
+        "title": "Median of Two Sorted Arrays",
+        "canonicalSlug": "median-of-two-sorted-arrays",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 17,
+    "slug": "bitwise-xor",
+    "title": "Bitwise XOR",
+    "originalTitle": "Pattern: Bitwise XOR",
+    "isConventionalPattern": true,
+    "description": "This pattern involves the use of Bitwise XOR to solve various array-based problems.",
+    "usage": "It's used when we need to manipulate and compare bits directly.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction",
+        "title": "Introduction",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Single Number (easy)",
+        "title": "Single Number",
+        "canonicalSlug": "single-number",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Two Single Numbers (medium)",
+        "title": "Two Single Numbers",
+        "canonicalSlug": "two-single-numbers",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Complement of Base 10 Number (medium)",
+        "title": "Complement of Base 10 Number",
+        "canonicalSlug": "complement-of-base-10-number",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Problem Challenge 1: Flip and Invert an Image (hard)",
+        "title": "Flip and Invert an Image",
+        "canonicalSlug": "flip-and-invert-an-image",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 18,
+    "slug": "top-k-elements",
+    "title": "Top K Elements",
+    "originalTitle": "Pattern: Top 'K' Elements",
+    "isConventionalPattern": true,
+    "description": "This pattern is used to find the top 'k' elements among a certain category.",
+    "usage": "It's commonly used in problems involving sorting, searching, and in heap data structures.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. [Introduction](13.-pattern-top-k-elements/01.Introduction.md)",
+        "title": "",
+        "canonicalSlug": "",
+        "itemType": "PROBLEM",
+        "difficulty": "UNKNOWN",
+        "links": [
+          {
+            "platform": "Repo",
+            "url": "13.-pattern-top-k-elements/01.Introduction.md",
+            "label": "Introduction"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Top 'K' Numbers (easy) [Solution](13.-pattern-top-k-elements/02.top-k-numbers.md)",
+        "title": "Top 'K' Numbers",
+        "canonicalSlug": "top-k-numbers",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "Repo",
+            "url": "13.-pattern-top-k-elements/02.top-k-numbers.md",
+            "label": "Solution"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Kth Smallest Number (easy)",
+        "title": "Kth Smallest Number",
+        "canonicalSlug": "kth-smallest-number",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. 'K' Closest Points to the Origin (easy) [Leetcode](https://leetcode.com/problems/k-closest-points-to-origin/)",
+        "title": "'K' Closest Points to the Origin",
+        "canonicalSlug": "k-closest-points-to-origin",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Connect Ropes (easy)",
+        "title": "Connect Ropes",
+        "canonicalSlug": "connect-ropes",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Top 'K' Frequent Numbers (medium)",
+        "title": "Top 'K' Frequent Numbers",
+        "canonicalSlug": "top-k-frequent-elements",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 7,
+        "rawLine": "7. Frequency Sort (medium)",
+        "title": "Frequency Sort",
+        "canonicalSlug": "frequency-sort",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 8,
+        "rawLine": "8. Kth Largest Number in a Stream (medium) [Leetcode](https://leetcode.com/problems/kth-largest-element-in-a-stream/)",
+        "title": "Kth Largest Number in a Stream",
+        "canonicalSlug": "kth-largest-element-in-a-stream",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 9,
+        "rawLine": "9. 'K' Closest Numbers (medium)",
+        "title": "'K' Closest Numbers",
+        "canonicalSlug": "k-closest-numbers",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 10,
+        "rawLine": "10. Maximum Distinct Elements (medium)",
+        "title": "Maximum Distinct Elements",
+        "canonicalSlug": "maximum-distinct-elements",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 11,
+        "rawLine": "11. Sum of Elements (medium)",
+        "title": "Sum of Elements",
+        "canonicalSlug": "sum-of-elements",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 12,
+        "rawLine": "12. Rearrange String (hard) <br>",
+        "title": "Rearrange String",
+        "canonicalSlug": "rearrange-string",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 13,
+        "rawLine": "13. Problem Challenge 1: Rearrange String K Distance Apart (hard)",
+        "title": "Rearrange String K Distance Apart",
+        "canonicalSlug": "rearrange-string-k-distance-apart",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 14,
+        "rawLine": "14. Problem Challenge 2: Scheduling Tasks (hard)",
+        "title": "Scheduling Tasks",
+        "canonicalSlug": "scheduling-tasks",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 15,
+        "rawLine": "15. Problem Challenge 3: Frequency Stack (hard)",
+        "title": "Frequency Stack",
+        "canonicalSlug": "maximum-frequency-stack",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 16,
+        "rawLine": "16. *[*Heap Implementation*](13.-pattern-top-k-elements/13.HeapImplementation.md)",
+        "title": "",
+        "canonicalSlug": "",
+        "itemType": "PROBLEM",
+        "difficulty": "UNKNOWN",
+        "links": [
+          {
+            "platform": "Repo",
+            "url": "13.-pattern-top-k-elements/13.HeapImplementation.md",
+            "label": "*Heap Implementation*"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 19,
+    "slug": "k-way-merge",
+    "title": "K-way Merge",
+    "originalTitle": "Pattern: K-way merge",
+    "isConventionalPattern": true,
+    "description": "This pattern involves merging 'k' sorted lists.",
+    "usage": "It's typically used in problems involving lists, where merging is required.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction",
+        "title": "Introduction",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Merge K Sorted Lists (medium) [Leetcode](https://leetcode.com/problems/merge-k-sorted-lists/)",
+        "title": "Merge K Sorted Lists",
+        "canonicalSlug": "merge-k-sorted-lists",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Kth Smallest Number in M Sorted Lists (Medium) [Geeksforgeeks](https://www.geeksforgeeks.org/find-m-th-smallest-value-in-k-sorted-arrays/)",
+        "title": "Kth Smallest Number in M Sorted Lists",
+        "canonicalSlug": "kth-smallest-number-in-m-sorted-lists",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "links": [
+          {
+            "platform": "GeeksforGeeks",
+            "url": "https://geeksforgeeks.org/find-m-th-smallest-value-in-k-sorted-arrays/",
+            "label": "Geeksforgeeks"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Kth Smallest Number in a Sorted Matrix (Hard) [Educative.io](https://www.educative.io/courses/grokking-the-coding-interview/x1NJVYKNvqz)",
+        "title": "Kth Smallest Number in a Sorted Matrix",
+        "canonicalSlug": "kth-smallest-number-in-a-sorted-matrix",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "links": [
+          {
+            "platform": "Educative",
+            "url": "https://educative.io/courses/grokking-the-coding-interview/x1NJVYKNvqz/",
+            "label": "Educative.io"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Smallest Number Range (Hard) [Leetcode](https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/)",
+        "title": "Smallest Number Range",
+        "canonicalSlug": "smallest-range-covering-k-lists",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Problem Challenge 1: K Pairs with Largest Sums (hard)",
+        "title": "K Pairs with Largest Sums",
+        "canonicalSlug": "k-pairs-with-largest-sums",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 20,
+    "slug": "greedy-algorithms",
+    "title": "Greedy Algorithms",
+    "originalTitle": "Pattern: Greedy Algorithms",
+    "isConventionalPattern": true,
+    "description": "Greedy Algorithms algorithmic category from the 28-category pattern library.",
+    "usage": "Apply Greedy Algorithms when problem constraints match its recognition signals.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction to Greedy Algorithm",
+        "title": "Introduction to Greedy Algorithm",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Valid Palindrome II (easy) [Leetcode](https://leetcode.com/problems/valid-palindrome-ii/)",
+        "title": "Valid Palindrome II",
+        "canonicalSlug": "valid-palindrome-ii",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/valid-palindrome-ii/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Maximum Length of Pair Chain (medium) [Leetcode](https://leetcode.com/problems/maximum-length-of-pair-chain/)",
+        "title": "Maximum Length of Pair Chain",
+        "canonicalSlug": "maximum-length-of-pair-chain",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/maximum-length-of-pair-chain/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Minimum Add to Make Parentheses Valid (medium) [Leetcode](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/)",
+        "title": "Minimum Add to Make Parentheses Valid",
+        "canonicalSlug": "minimum-add-to-make-parentheses-valid",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Remove Duplicate Letters (medium) [Leetcode](https://leetcode.com/problems/remove-duplicate-letters/)",
+        "title": "Remove Duplicate Letters",
+        "canonicalSlug": "remove-duplicate-letters",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/remove-duplicate-letters/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Largest Palindromic Number (Medium) [Leetcode](https://leetcode.com/problems/largest-palindromic-number/)",
+        "title": "Largest Palindromic Number",
+        "canonicalSlug": "largest-palindromic-number",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/largest-palindromic-number/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 7,
+        "rawLine": "7. Removing Minimum and Maximum From Array (medium) [Leetcode](https://leetcode.com/problems/removing-minimum-and-maximum-from-array/)",
+        "title": "Removing Minimum and Maximum From Array",
+        "canonicalSlug": "removing-minimum-and-maximum-from-array",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/removing-minimum-and-maximum-from-array/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 21,
+    "slug": "0-1-knapsack",
+    "title": "0/1 Knapsack",
+    "originalTitle": "Pattern : 0/1 Knapsack (Dynamic Programming)",
+    "isConventionalPattern": true,
+    "description": "This pattern deals with problems where items have different values and weights, and we need to determine the maximum value we can carry.",
+    "usage": "It's typically used in optimization problems, especially those involving physical constraints.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction",
+        "title": "Introduction",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. 0/1 Knapsack (medium) [Geeksforgeeks](https://www.geeksforgeeks.org/0-1-knapsack-problem-dp-10/)",
+        "title": "0/1 Knapsack",
+        "canonicalSlug": "0-1-knapsack",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "GeeksforGeeks",
+            "url": "https://geeksforgeeks.org/0-1-knapsack-problem-dp-10/",
+            "label": "Geeksforgeeks"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Equal Subset Sum Partition (medium) [Leetcode](https://leetcode.com/problems/partition-equal-subset-sum/)",
+        "title": "Equal Subset Sum Partition",
+        "canonicalSlug": "partition-equal-subset-sum",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Subset Sum (medium) [Geeksforgeeks](https://www.geeksforgeeks.org/subset-sum-problem-dp-25/)",
+        "title": "Subset Sum",
+        "canonicalSlug": "subset-sum",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "GeeksforGeeks",
+            "url": "https://geeksforgeeks.org/subset-sum-problem-dp-25/",
+            "label": "Geeksforgeeks"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Minimum Subset Sum Difference (hard) [Geeksforgeeks](https://www.geeksforgeeks.org/partition-a-set-into-two-subsets-such-that-the-difference-of-subset-sums-is-minimum/)",
+        "title": "Minimum Subset Sum Difference",
+        "canonicalSlug": "minimum-subset-sum-difference",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "GeeksforGeeks",
+            "url": "https://geeksforgeeks.org/partition-a-set-into-two-subsets-such-that-the-difference-of-subset-sums-is-minimum/",
+            "label": "Geeksforgeeks"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Problem Challenge 1: Count of Subset Sum (hard)",
+        "title": "Count of Subset Sum",
+        "canonicalSlug": "count-of-subset-sum",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 7,
+        "rawLine": "7. Problem Challenge 2: Target Sum (hard)",
+        "title": "Target Sum",
+        "canonicalSlug": "target-sum",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 22,
+    "slug": "backtracking",
+    "title": "Backtracking",
+    "originalTitle": "Pattern: Backtracking",
+    "isConventionalPattern": true,
+    "description": "This pattern involves exploring all possible solutions and then backtracking to correct the course whenever you're on the wrong path.",
+    "usage": "It's typically used for solving complex combinatorial problems, puzzles, and games.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction to Backtracking Pattern",
+        "title": "Introduction to Backtracking Pattern",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Combination Sum (medium) [Leetcode - I](https://leetcode.com/problems/combination-sum/) [Leetcode - II](https://leetcode.com/problems/combination-sum-ii/) [Leetcode - III](https://leetcode.com/problems/combination-sum-iii/) [Leetcode - IV](https://leetcode.com/problems/combination-sum-iv/)",
+        "title": "Combination Sum",
+        "canonicalSlug": "combination-sum",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/combination-sum/",
+            "label": "Leetcode - I"
+          },
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/combination-sum-ii/",
+            "label": "Leetcode - II"
+          },
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/combination-sum-iii/",
+            "label": "Leetcode - III"
+          },
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/combination-sum-iv/",
+            "label": "Leetcode - IV"
+          }
+        ],
+        "needsReview": true
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Word Search (medium) [Leetcode - I](https://leetcode.com/problems/word-search/) [Leetcode - II (Hard)](https://leetcode.com/problems/word-search-ii/)",
+        "title": "Word Search",
+        "canonicalSlug": "word-search",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/word-search/",
+            "label": "Leetcode - I"
+          },
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/word-search-ii/",
+            "label": "Leetcode - II (Hard)"
+          }
+        ],
+        "needsReview": true
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Sudoku Solver (hard) [Leetcode](https://leetcode.com/problems/sudoku-solver/)",
+        "title": "Sudoku Solver",
+        "canonicalSlug": "sudoku-solver",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/sudoku-solver/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Factor Combinations (medium) [Leetcode+](https://leetcode.com/problems/factor-combinations/)",
+        "title": "Factor Combinations",
+        "canonicalSlug": "factor-combinations",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/factor-combinations/",
+            "label": "Leetcode+"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Split a String Into the Max Number of Unique Substrings (medium) [Leetcode](https://leetcode.com/problems/split-a-string-into-the-max-number-of-unique-substrings/)",
+        "title": "Split a String Into the Max Number of Unique Substrings",
+        "canonicalSlug": "split-a-string-into-the-max-number-of-unique-substrings",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/split-a-string-into-the-max-number-of-unique-substrings/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 23,
+    "slug": "trie",
+    "title": "Trie",
+    "originalTitle": "Pattern: Trie",
+    "isConventionalPattern": true,
+    "description": "Trie algorithmic category from the 28-category pattern library.",
+    "usage": "Apply Trie when problem constraints match its recognition signals.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction to Trie",
+        "title": "Introduction to Trie",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Implement Trie (Prefix Tree) (medium) [Leetcode](https://leetcode.com/problems/implement-trie-prefix-tree/)",
+        "title": "Implement Trie (Prefix Tree)",
+        "canonicalSlug": "implement-trie-prefix-tree",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Index Pairs of a String (easy) [Leetcode+](https://leetcode.com/problems/index-pairs-of-a-string/)",
+        "title": "Index Pairs of a String",
+        "canonicalSlug": "index-pairs-of-a-string",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/index-pairs-of-a-string/",
+            "label": "Leetcode+"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Design Add and Search Words Data Structure (medium) [Leetcode](https://leetcode.com/problems/design-add-and-search-words-data-structure/)",
+        "title": "Design Add and Search Words Data Structure",
+        "canonicalSlug": "design-add-and-search-words-data-structure",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Extra Characters in a String (medium) [Leetcode](https://leetcode.com/problems/extra-characters-in-a-string/)",
+        "title": "Extra Characters in a String",
+        "canonicalSlug": "extra-characters-in-a-string",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/extra-characters-in-a-string/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Search Suggestions System (medium) [Leetcode](https://leetcode.com/problems/search-suggestions-system/)",
+        "title": "Search Suggestions System",
+        "canonicalSlug": "search-suggestions-system",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/search-suggestions-system/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 24,
+    "slug": "topological-sort",
+    "title": "Topological Sort",
+    "originalTitle": "Pattern: Topological Sort (Graph)",
+    "isConventionalPattern": true,
+    "description": "This pattern involves sorting nodes in a directed graph in a specific order where the preceding node comes before the following node.",
+    "usage": "It's used for scheduling problems and in scenarios where order needs to be imposed on how you process nodes.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction",
+        "title": "Introduction",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Topological Sort (medium) [Youtube](https://www.youtube.com/watch?v=cIBFEhD77b4)",
+        "title": "Topological Sort",
+        "canonicalSlug": "topological-sort",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "YouTube",
+            "url": "https://youtube.com/watch/",
+            "label": "Youtube"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Tasks Scheduling (medium) [Leetcode-Similar](https://leetcode.com/problems/course-schedule/)",
+        "title": "Tasks Scheduling",
+        "canonicalSlug": "course-schedule",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/course-schedule/",
+            "label": "Leetcode-Similar"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Tasks Scheduling Order (medium) [Leetcode-Similar](https://leetcode.com/problems/course-schedule/)",
+        "title": "Tasks Scheduling Order",
+        "canonicalSlug": "course-schedule",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/course-schedule/",
+            "label": "Leetcode-Similar"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. All Tasks Scheduling Orders (hard) [Leetcode-Similar](https://leetcode.com/problems/course-schedule-ii/)",
+        "title": "All Tasks Scheduling Orders",
+        "canonicalSlug": "course-schedule-ii",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/course-schedule-ii/",
+            "label": "Leetcode-Similar"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 6,
+        "rawLine": "6. Alien Dictionary (hard) [Leetcode](https://leetcode.com/problems/alien-dictionary/)",
+        "title": "Alien Dictionary",
+        "canonicalSlug": "alien-dictionary",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/alien-dictionary/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 7,
+        "rawLine": "7. Problem Challenge 1: Reconstructing a Sequence (hard) [Leetcode](https://leetcode.com/problems/sequence-reconstruction/)",
+        "title": "Reconstructing a Sequence",
+        "canonicalSlug": "sequence-reconstruction",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/sequence-reconstruction/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 8,
+        "rawLine": "8. Problem Challenge 2: Minimum Height Trees (hard) [Leetcode](https://leetcode.com/problems/minimum-height-trees/)",
+        "title": "Minimum Height Trees",
+        "canonicalSlug": "minimum-height-trees",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/minimum-height-trees/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 25,
+    "slug": "union-find",
+    "title": "Union Find",
+    "originalTitle": "Pattern: Union Find",
+    "isConventionalPattern": true,
+    "description": "Union Find, also known as Disjoint Set Union (DSU), is a data structure that keeps track of a partition of a set into disjoint subsets.",
+    "usage": "This pattern is particularly useful for problems where we need to find whether 2 elements belong to the same group or need to solve connectivity-related problems in a graph or tree.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction to Union Find Pattern",
+        "title": "Introduction to Union Find Pattern",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Redundant Connection (medium) [Leetcode - I](https://leetcode.com/problems/redundant-connection/) [Leetcode - II (Hard)](https://leetcode.com/problems/redundant-connection-ii/)",
+        "title": "Redundant Connection",
+        "canonicalSlug": "redundant-connection",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/redundant-connection/",
+            "label": "Leetcode - I"
+          },
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/redundant-connection-ii/",
+            "label": "Leetcode - II (Hard)"
+          }
+        ],
+        "needsReview": true
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Number of Provinces (medium) [Leetcode](https://leetcode.com/problems/number-of-provinces/)",
+        "title": "Number of Provinces",
+        "canonicalSlug": "number-of-provinces",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/number-of-provinces/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Is Graph Bipartite? (medium) [Leetcode](https://leetcode.com/problems/is-graph-bipartite/)",
+        "title": "Is Graph Bipartite?",
+        "canonicalSlug": "is-graph-bipartite",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/is-graph-bipartite/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Path With Minimum Effort (medium) [Leetcode](https://leetcode.com/problems/path-with-minimum-effort/)",
+        "title": "Path With Minimum Effort",
+        "canonicalSlug": "path-with-minimum-effort",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/path-with-minimum-effort/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 26,
+    "slug": "ordered-set",
+    "title": "Ordered Set",
+    "originalTitle": "Ordered Set",
+    "isConventionalPattern": true,
+    "description": "Ordered Set algorithmic category from the 28-category pattern library.",
+    "usage": "Apply Ordered Set when problem constraints match its recognition signals.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction to Ordered Set Pattern",
+        "title": "Introduction to Ordered Set Pattern",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Merge Similar Items (easy) [Leetcode](https://leetcode.com/problems/merge-similar-items/)",
+        "title": "Merge Similar Items",
+        "canonicalSlug": "merge-similar-items",
+        "itemType": "PROBLEM",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "easy",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/merge-similar-items/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. 132 Pattern (medium) [Leetcode](https://leetcode.com/problems/132-pattern/)",
+        "title": "132 Pattern",
+        "canonicalSlug": "132-pattern",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/132-pattern/",
+            "label": "Leetcode"
+          }
+        ],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. My Calendar I (medium) [Leetcode](https://leetcode.com/problems/my-calendar-i/) [Leetcode - II](https://leetcode.com/problems/my-calendar-ii/) [Leetcode - III (Hard)](https://leetcode.com/problems/my-calendar-iii/)",
+        "title": "My Calendar I",
+        "canonicalSlug": "my-calendar-i",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/my-calendar-i/",
+            "label": "Leetcode"
+          },
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/my-calendar-ii/",
+            "label": "Leetcode - II"
+          },
+          {
+            "platform": "LeetCode",
+            "url": "https://leetcode.com/problems/my-calendar-iii/",
+            "label": "Leetcode - III (Hard)"
+          }
+        ],
+        "needsReview": true
+      },
+      {
+        "orderIndex": 5,
+        "rawLine": "5. Longest Continuous Subarray (medium)",
+        "title": "Longest Continuous Subarray",
+        "canonicalSlug": "longest-continuous-subarray",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 27,
+    "slug": "multi-thread",
+    "title": "Multi-thread",
+    "originalTitle": "Pattern: Multi-thread",
+    "isConventionalPattern": false,
+    "description": "Multi-thread algorithmic category from the 28-category pattern library.",
+    "usage": "Supplementary non-conventional category preserved from source curriculum.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Introduction to Multi-threaded Pattern",
+        "title": "Introduction to Multi-threaded Pattern",
+        "itemType": "INTRO",
+        "difficulty": "UNKNOWN",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 2,
+        "rawLine": "2. Same Tree (medium)",
+        "title": "Same Tree",
+        "canonicalSlug": "same-tree",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 3,
+        "rawLine": "3. Invert Binary Tree (medium)",
+        "title": "Invert Binary Tree",
+        "canonicalSlug": "invert-binary-tree",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [],
+        "needsReview": false
+      },
+      {
+        "orderIndex": 4,
+        "rawLine": "4. Binary Search Tree Iterator (medium)",
+        "title": "Binary Search Tree Iterator",
+        "canonicalSlug": "binary-search-tree-iterator",
+        "itemType": "PROBLEM",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "medium",
+        "links": [],
+        "needsReview": false
+      }
+    ]
+  },
+  {
+    "number": 28,
+    "slug": "miscellaneous",
+    "title": "Miscellaneous",
+    "originalTitle": "Miscellaneous",
+    "isConventionalPattern": false,
+    "description": "Miscellaneous algorithmic category from the 28-category pattern library.",
+    "usage": "Supplementary non-conventional category preserved from source curriculum.",
+    "items": [
+      {
+        "orderIndex": 1,
+        "rawLine": "1. Kth Smallest Number (hard)",
+        "title": "Kth Smallest Number",
+        "canonicalSlug": "kth-smallest-number",
+        "itemType": "PROBLEM",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "hard",
+        "links": [],
+        "needsReview": false
+      }
+    ]
+  }
+]

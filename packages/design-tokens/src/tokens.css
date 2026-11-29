@@ -1,0 +1,171 @@
+/* Abhyas Design Tokens — Precision Engineering Workspace */
+:root {
+  /* Palette primitives */
+  --ab-bg-canvas-light: #fafafa;
+  --ab-bg-canvas-dark: #090b0f;
+
+  --ab-bg-surface-light: #ffffff;
+  --ab-bg-surface-dark: #11141b;
+
+  --ab-bg-subtle-light: #f3f4f6;
+  --ab-bg-subtle-dark: #171b24;
+
+  --ab-bg-elevated-light: #ffffff;
+  --ab-bg-elevated-dark: #1b202b;
+
+  --ab-border-light: #e5e7eb;
+  --ab-border-dark: #252b38;
+
+  --ab-border-strong-light: #d1d5db;
+  --ab-border-strong-dark: #333c4d;
+
+  --ab-text-primary-light: #111827;
+  --ab-text-primary-dark: #f3f4f6;
+
+  --ab-text-secondary-light: #4b5563;
+  --ab-text-secondary-dark: #9ca3af;
+
+  --ab-text-muted-light: #6b7280;
+  --ab-text-muted-dark: #6e7787;
+
+  /* Restrained primary accent (Cobalt / Slate Indigo) */
+  --ab-accent-light: #2563eb;
+  --ab-accent-dark: #60a5fa;
+  --ab-accent-subtle-light: #eff6ff;
+  --ab-accent-subtle-dark: rgba(59, 130, 246, 0.14);
+  --ab-accent-text-light: #ffffff;
+  --ab-accent-text-dark: #091326;
+
+  /* Semantic status: Emerald (mastery), Amber (revision/attention), Red (error/failure) */
+  --ab-emerald-light: #059669;
+  --ab-emerald-dark: #34d399;
+  --ab-emerald-bg-light: #ecfdf5;
+  --ab-emerald-bg-dark: rgba(16, 185, 129, 0.14);
+
+  --ab-amber-light: #d97706;
+  --ab-amber-dark: #fbbf24;
+  --ab-amber-bg-light: #fffbeb;
+  --ab-amber-bg-dark: rgba(245, 158, 11, 0.14);
+
+  --ab-red-light: #dc2626;
+  --ab-red-dark: #f87171;
+  --ab-red-bg-light: #fef2f2;
+  --ab-red-bg-dark: rgba(239, 68, 68, 0.14);
+
+  /* Heatmap intensity scale (5 levels) */
+  --ab-heat-0-light: #ebedf0;
+  --ab-heat-1-light: #9be9a8;
+  --ab-heat-2-light: #40c463;
+  --ab-heat-3-light: #30a14e;
+  --ab-heat-4-light: #216e39;
+
+  --ab-heat-0-dark: #161b22;
+  --ab-heat-1-dark: #0e4429;
+  --ab-heat-2-dark: #006d32;
+  --ab-heat-3-dark: #26a641;
+  --ab-heat-4-dark: #39d353;
+
+  /* Semantic tokens resolved via light-dark() with media-query fallback */
+  --ab-bg-canvas: var(--ab-bg-canvas-light);
+  --ab-bg-surface: var(--ab-bg-surface-light);
+  --ab-bg-subtle: var(--ab-bg-subtle-light);
+  --ab-bg-elevated: var(--ab-bg-elevated-light);
+  --ab-border: var(--ab-border-light);
+  --ab-border-strong: var(--ab-border-strong-light);
+  --ab-text-primary: var(--ab-text-primary-light);
+  --ab-text-secondary: var(--ab-text-secondary-light);
+  --ab-text-muted: var(--ab-text-muted-light);
+  --ab-accent: var(--ab-accent-light);
+  --ab-accent-subtle: var(--ab-accent-subtle-light);
+  --ab-accent-text: var(--ab-accent-text-light);
+  --ab-emerald: var(--ab-emerald-light);
+  --ab-emerald-bg: var(--ab-emerald-bg-light);
+  --ab-amber: var(--ab-amber-light);
+  --ab-amber-bg: var(--ab-amber-bg-light);
+  --ab-red: var(--ab-red-light);
+  --ab-red-bg: var(--ab-red-bg-light);
+  --ab-heat-0: var(--ab-heat-0-light);
+  --ab-heat-1: var(--ab-heat-1-light);
+  --ab-heat-2: var(--ab-heat-2-light);
+  --ab-heat-3: var(--ab-heat-3-light);
+  --ab-heat-4: var(--ab-heat-4-light);
+
+  /* Typography & Radii */
+  --ab-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --ab-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --ab-radius-sm: 4px;
+  --ab-radius-md: 6px;
+  --ab-radius-lg: 8px;
+
+  --ab-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --ab-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  color-scheme: light dark;
+  accent-color: var(--ab-accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ab-bg-canvas: var(--ab-bg-canvas-dark);
+    --ab-bg-surface: var(--ab-bg-surface-dark);
+    --ab-bg-subtle: var(--ab-bg-subtle-dark);
+    --ab-bg-elevated: var(--ab-bg-elevated-dark);
+    --ab-border: var(--ab-border-dark);
+    --ab-border-strong: var(--ab-border-strong-dark);
+    --ab-text-primary: var(--ab-text-primary-dark);
+    --ab-text-secondary: var(--ab-text-secondary-dark);
+    --ab-text-muted: var(--ab-text-muted-dark);
+    --ab-accent: var(--ab-accent-dark);
+    --ab-accent-subtle: var(--ab-accent-subtle-dark);
+    --ab-accent-text: var(--ab-accent-text-dark);
+    --ab-emerald: var(--ab-emerald-dark);
+    --ab-emerald-bg: var(--ab-emerald-bg-dark);
+    --ab-amber: var(--ab-amber-dark);
+    --ab-amber-bg: var(--ab-amber-bg-dark);
+    --ab-red: var(--ab-red-dark);
+    --ab-red-bg: var(--ab-red-bg-dark);
+    --ab-heat-0: var(--ab-heat-0-dark);
+    --ab-heat-1: var(--ab-heat-1-dark);
+    --ab-heat-2: var(--ab-heat-2-dark);
+    --ab-heat-3: var(--ab-heat-3-dark);
+    --ab-heat-4: var(--ab-heat-4-dark);
+  }
+}
+
+@supports (color: light-dark(white, black)) {
+  :root {
+    --ab-bg-canvas: light-dark(var(--ab-bg-canvas-light), var(--ab-bg-canvas-dark));
+    --ab-bg-surface: light-dark(var(--ab-bg-surface-light), var(--ab-bg-surface-dark));
+    --ab-bg-subtle: light-dark(var(--ab-bg-subtle-light), var(--ab-bg-subtle-dark));
+    --ab-bg-elevated: light-dark(var(--ab-bg-elevated-light), var(--ab-bg-elevated-dark));
+    --ab-border: light-dark(var(--ab-border-light), var(--ab-border-dark));
+    --ab-border-strong: light-dark(var(--ab-border-strong-light), var(--ab-border-strong-dark));
+    --ab-text-primary: light-dark(var(--ab-text-primary-light), var(--ab-text-primary-dark));
+    --ab-text-secondary: light-dark(var(--ab-text-secondary-light), var(--ab-text-secondary-dark));
+    --ab-text-muted: light-dark(var(--ab-text-muted-light), var(--ab-text-muted-dark));
+    --ab-accent: light-dark(var(--ab-accent-light), var(--ab-accent-dark));
+    --ab-accent-subtle: light-dark(var(--ab-accent-subtle-light), var(--ab-accent-subtle-dark));
+    --ab-accent-text: light-dark(var(--ab-accent-text-light), var(--ab-accent-text-dark));
+    --ab-emerald: light-dark(var(--ab-emerald-light), var(--ab-emerald-dark));
+    --ab-emerald-bg: light-dark(var(--ab-emerald-bg-light), var(--ab-emerald-bg-dark));
+    --ab-amber: light-dark(var(--ab-amber-light), var(--ab-amber-dark));
+    --ab-amber-bg: light-dark(var(--ab-amber-bg-light), var(--ab-amber-bg-dark));
+    --ab-red: light-dark(var(--ab-red-light), var(--ab-red-dark));
+    --ab-red-bg: light-dark(var(--ab-red-bg-light), var(--ab-red-bg-dark));
+    --ab-heat-0: light-dark(var(--ab-heat-0-light), var(--ab-heat-0-dark));
+    --ab-heat-1: light-dark(var(--ab-heat-1-light), var(--ab-heat-1-dark));
+    --ab-heat-2: light-dark(var(--ab-heat-2-light), var(--ab-heat-2-dark));
+    --ab-heat-3: light-dark(var(--ab-heat-3-light), var(--ab-heat-3-dark));
+    --ab-heat-4: light-dark(var(--ab-heat-4-light), var(--ab-heat-4-dark));
+  }
+}
+
+/* Map <meta name="color-scheme"> override back to :root color-scheme */
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}

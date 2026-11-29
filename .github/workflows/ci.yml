@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.34.9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.15.0
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter './packages/*' build
+      - run: npx prisma generate --schema=prisma/schema.prisma
+      - run: pnpm test:unit
+      - run: pnpm --filter @abhyas/api build
+      - run: pnpm --filter @abhyas/api test
+      - run: pnpm --filter @abhyas/web typecheck
+      - run: pnpm --filter @abhyas/web build
+      - run: pnpm lint
+
+  docker-build-scan:
+    needs: verify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Docker image
+        run: docker build -t abhyas:ci .
+      - name: Run Trivy vulnerability scanner
+        uses: aquasecurity/trivy-action@0.30.0
+        with:
+          image-ref: abhyas:ci
+          format: table
+          exit-code: "0"
+          severity: CRITICAL,HIGH

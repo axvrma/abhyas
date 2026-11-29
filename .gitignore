@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.angular/
+tmp/
+data/
+backups/
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.local
+coverage/
+playwright-report/
+test-results/
+.DS_Store
+apps/api/prisma/dev.db*

@@ -1,0 +1,770 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(cuid())
+  username     String   @unique
+  email        String?  @unique
+  displayName  String
+  passwordHash String
+  role         String   @default("OWNER")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  sessions           Session[]
+  preferences        UserPreference?
+  attempts           Attempt[]
+  solutions          Solution[]
+  masteryRecords     MasteryRecord[]
+  revisionSchedules  RevisionSchedule[]
+  revisionAttempts   RevisionAttempt[]
+  studySessions      StudySession[]
+  dailyPlans         DailyPlan[]
+  notes              Note[]
+  mistakes           Mistake[]
+  flashcardReviews   FlashcardReview[]
+  assessmentAttempts AssessmentAttempt[]
+  activityEvents     ActivityEvent[]
+  importBatches      ImportBatch[]
+  integrations       IntegrationSetting[]
+  backupRecords      BackupRecord[]
+  resourceProgress   Resource[]
+}
+
+model Session {
+  id         String   @id @default(cuid())
+  userId     String
+  tokenHash  String   @unique
+  csrfToken  String
+  userAgent  String?
+  ipAddress  String?
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  lastSeenAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+model UserPreference {
+  id                    String   @id @default(cuid())
+  userId                String   @unique
+  timezone              String   @default("Asia/Kolkata")
+  theme                 String   @default("system") // system | light | dark
+  dailyStudyMinutes     Int      @default(90)
+  preferredStudyDaysJson String  @default("[1,2,3,4,5,6,0]") // 0=Sun..6=Sat
+  selectedPlannerMode   String   @default("GUIDED")
+  selectedTrackId       String?
+  targetInterviewDate   DateTime?
+  preferredLanguage     String   @default("typescript")
+  offlineCacheEnabled   Boolean  @default(false)
+  diagnosticCompleted   Boolean  @default(false)
+  diagnosticRecommendedStart String?
+  updatedAt             DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Concept {
+  id                  String   @id @default(cuid())
+  slug                String   @unique
+  title               String
+  category            String   // FOUNDATION | DATA_STRUCTURE | ALGORITHM | SUPPLEMENTARY | PERSONAL
+  summary             String
+  whatItIs            String
+  whyItMatters        String
+  whenToUse           String
+  recognitionSignals  String
+  whenNotToUse        String
+  walkthrough         String
+  pseudocode          String
+  jsTemplate          String
+  tsTemplate          String
+  timeComplexity      String
+  spaceComplexity     String
+  commonMistakes      String
+  edgeCases           String
+  isGeneratedContent  Boolean  @default(true)
+  sourceOrigin        String   @default("ABHYAS_CORE")
+  orderIndex          Int      @default(0)
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+
+  prerequisitesRequired ConceptPrerequisite[] @relation("ConceptDependsOn")
+  prerequisiteFor       ConceptPrerequisite[] @relation("ConceptRequiredBy")
+  patterns              PatternConcept[]
+  problems              ProblemConcept[]
+  resources             ResourceAssociation[]
+  notes                 Note[]
+  flashcards            Flashcard[]
+  masteryRecords        MasteryRecord[]
+}
+
+model ConceptPrerequisite {
+  id             String @id @default(cuid())
+  conceptId      String
+  prerequisiteId String
+
+  concept      Concept @relation("ConceptDependsOn", fields: [conceptId], references: [id], onDelete: Cascade)
+  prerequisite Concept @relation("ConceptRequiredBy", fields: [prerequisiteId], references: [id], onDelete: Cascade)
+
+  @@unique([conceptId, prerequisiteId])
+}
+
+model Pattern {
+  id                  String   @id @default(cuid())
+  slug                String   @unique
+  number              Int      @unique
+  title               String
+  originalTitle       String
+  isConventionalPattern Boolean @default(true) // false for Multi-thread & Miscellaneous
+  description         String
+  usage               String
+  whatItIs            String
+  whyItMatters        String
+  whenToUse           String
+  recognitionSignals  String
+  whenNotToUse        String
+  walkthrough         String
+  pseudocode          String
+  jsTemplate          String
+  tsTemplate          String
+  timeComplexity      String
+  spaceComplexity     String
+  commonMistakes      String
+  edgeCases           String
+  isGeneratedContent  Boolean  @default(true)
+  sourceOrigin        String   @default("SOURCE_B_GROKKING")
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+
+  concepts       PatternConcept[]
+  problems       ProblemPattern[]
+  primaryFor     Problem[]        @relation("PrimaryPattern")
+  resources      ResourceAssociation[]
+  notes          Note[]
+  flashcards     Flashcard[]
+  masteryRecords MasteryRecord[]
+}
+
+model PatternConcept {
+  id        String @id @default(cuid())
+  patternId String
+  conceptId String
+
+  pattern Pattern @relation(fields: [patternId], references: [id], onDelete: Cascade)
+  concept Concept @relation(fields: [conceptId], references: [id], onDelete: Cascade)
+
+  @@unique([patternId, conceptId])
+}
+
+model Problem {
+  id                  String   @id @default(cuid())
+  slug                String   @unique
+  canonicalTitle      String
+  description         String?
+  difficulty          String   @default("UNKNOWN") // EASY | MEDIUM | HARD | UNKNOWN
+  sourceDifficultyRaw String?
+  primaryPatternId    String?
+  primaryUrl          String?
+  platformLinksJson   String   @default("[]") // JSON Array<{platform, url, label}>
+  estimatedTimeComplexity  String?
+  estimatedSpaceComplexity String?
+  hintsJson           String   @default("[]")
+  edgeCasesJson       String   @default("[]")
+  isBookmarked        Boolean  @default(false)
+  personalNotes       String?
+  sourceOrigin        String   @default("IMPORTED")
+  sourceMetadataJson  String   @default("{}")
+  needsReview         Boolean  @default(false)
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+
+  primaryPattern    Pattern?              @relation("PrimaryPattern", fields: [primaryPatternId], references: [id], onDelete: SetNull)
+  aliases           ProblemAlias[]
+  concepts          ProblemConcept[]
+  patterns          ProblemPattern[]
+  prerequisites     ProblemPrerequisite[] @relation("ProblemNeeds")
+  prerequisiteFor   ProblemPrerequisite[] @relation("ProblemUnlocks")
+  curriculumItems   CurriculumItem[]
+  collectionItems   CollectionItem[]
+  resources         ResourceAssociation[]
+  attempts          Attempt[]
+  solutions         Solution[]
+  testCases         TestCase[]
+  masteryRecords    MasteryRecord[]
+  revisionSchedules RevisionSchedule[]
+  notes             Note[]
+  mistakes          Mistake[]
+  flashcards        Flashcard[]
+
+  @@index([primaryPatternId])
+  @@index([difficulty])
+}
+
+model ProblemAlias {
+  id        String   @id @default(cuid())
+  problemId String
+  alias     String
+  source    String
+  createdAt DateTime @default(now())
+
+  problem Problem @relation(fields: [problemId], references: [id], onDelete: Cascade)
+
+  @@unique([problemId, alias])
+  @@index([alias])
+}
+
+model ProblemConcept {
+  id        String @id @default(cuid())
+  problemId String
+  conceptId String
+
+  problem Problem @relation(fields: [problemId], references: [id], onDelete: Cascade)
+  concept Concept @relation(fields: [conceptId], references: [id], onDelete: Cascade)
+
+  @@unique([problemId, conceptId])
+}
+
+model ProblemPattern {
+  id        String  @id @default(cuid())
+  problemId String
+  patternId String
+  isPrimary Boolean @default(false)
+
+  problem Problem @relation(fields: [problemId], references: [id], onDelete: Cascade)
+  pattern Pattern @relation(fields: [patternId], references: [id], onDelete: Cascade)
+
+  @@unique([problemId, patternId])
+}
+
+model ProblemPrerequisite {
+  id             String @id @default(cuid())
+  problemId      String
+  prerequisiteId String
+
+  problem      Problem @relation("ProblemNeeds", fields: [problemId], references: [id], onDelete: Cascade)
+  prerequisite Problem @relation("ProblemUnlocks", fields: [prerequisiteId], references: [id], onDelete: Cascade)
+
+  @@unique([problemId, prerequisiteId])
+}
+
+model Curriculum {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  title       String
+  description String
+  sourceType  String   // DAY_WISE | WEEKLY_ROADMAP | CUSTOM
+  isEditable  Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  units CurriculumUnit[]
+}
+
+model CurriculumUnit {
+  id            String   @id @default(cuid())
+  curriculumId  String
+  unitNumber    Int
+  title         String
+  phaseLabel    String
+  description   String?
+  isGap         Boolean  @default(false) // e.g., Day 79 documented source gap
+  isSupplemental Boolean @default(false) // e.g., Week 14 Abhyas-created consolidation
+  orderIndex    Int
+
+  curriculum Curriculum       @relation(fields: [curriculumId], references: [id], onDelete: Cascade)
+  items      CurriculumItem[]
+
+  @@unique([curriculumId, unitNumber])
+  @@index([curriculumId, orderIndex])
+}
+
+model CurriculumItem {
+  id               String  @id @default(cuid())
+  unitId           String
+  problemId        String?
+  title            String
+  itemType         String  @default("PROBLEM") // PROBLEM | THEORY | INTRO | GAP
+  orderIndex       Int
+  sourceStatus     String? // Preserved historical sheet status (e.g., Done)
+  originalUrl      String?
+  notes            String?
+
+  unit    CurriculumUnit @relation(fields: [unitId], references: [id], onDelete: Cascade)
+  problem Problem?       @relation(fields: [problemId], references: [id], onDelete: SetNull)
+
+  @@index([unitId, orderIndex])
+  @@index([problemId])
+}
+
+model Collection {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  title       String
+  description String
+  disclaimer  String?  // e.g. user-provided collection disclaimer
+  isCurated   Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  items CollectionItem[]
+}
+
+model CollectionItem {
+  id           String  @id @default(cuid())
+  collectionId String
+  problemId    String
+  orderIndex   Int
+  notes        String?
+
+  collection Collection @relation(fields: [collectionId], references: [id], onDelete: Cascade)
+  problem    Problem    @relation(fields: [problemId], references: [id], onDelete: Cascade)
+
+  @@unique([collectionId, problemId])
+  @@index([collectionId, orderIndex])
+}
+
+model Resource {
+  id              String   @id @default(cuid())
+  userId          String?
+  title           String
+  type            String   // YOUTUBE_VIDEO | YOUTUBE_PLAYLIST | ARTICLE | PDF | DOCUMENT | NOTE
+  url             String?
+  filePath        String?  // relative secure path inside uploads dir
+  mimeType        String?
+  fileSizeBytes   Int?
+  description     String?
+  youtubeVideoId  String?
+  playlistId      String?
+  durationSeconds Int?
+  resumeSeconds   Int      @default(0)
+  isCompleted     Boolean  @default(false)
+  isBookmarked    Boolean  @default(false)
+  timestampNotesJson String @default("[]") // Array<{seconds, note}>
+  offlinePinned   Boolean  @default(false)
+  lastAccessedAt  DateTime?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  user         User?                 @relation(fields: [userId], references: [id], onDelete: SetNull)
+  associations ResourceAssociation[]
+}
+
+model ResourceAssociation {
+  id         String  @id @default(cuid())
+  resourceId String
+  conceptId  String?
+  patternId  String?
+  problemId  String?
+
+  resource Resource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+  concept  Concept? @relation(fields: [conceptId], references: [id], onDelete: Cascade)
+  pattern  Pattern? @relation(fields: [patternId], references: [id], onDelete: Cascade)
+  problem  Problem? @relation(fields: [problemId], references: [id], onDelete: Cascade)
+
+  @@index([resourceId])
+  @@index([conceptId])
+  @@index([patternId])
+  @@index([problemId])
+}
+
+model Attempt {
+  id                 String   @id @default(cuid())
+  userId             String
+  problemId          String
+  studySessionId     String?
+  outcome            String   // NOT_ATTEMPTED | UNABLE_TO_SOLVE | UNDERSTOOD_SOLUTION | SOLVED_WITH_HINTS | SOLVED_INDEPENDENTLY | SOLVED_OPTIMALLY | REVISED_SUCCESSFULLY | NEEDS_REVISION
+  verificationSource String   @default("USER_REPORTED") // USER_REPORTED | EXTERNAL_PLATFORM | LOCAL_RUNNER | ASSESSMENT
+  language           String   @default("typescript")
+  durationSeconds    Int      @default(0)
+  hintsUsed          Int      @default(0)
+  isValidTiming      Boolean  @default(true)
+  isFirstAttempt     Boolean  @default(false)
+  timeComplexity     String?
+  spaceComplexity    String?
+  edgeCasesCheckedJson String @default("[]")
+  approachSummary    String?
+  reflection         String?
+  codeSnapshot       String?
+  clientEventId      String?  @unique // prevents offline/double-submit duplicates
+  createdAt          DateTime @default(now())
+
+  user         User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  problem      Problem       @relation(fields: [problemId], references: [id], onDelete: Cascade)
+  studySession StudySession? @relation(fields: [studySessionId], references: [id], onDelete: SetNull)
+
+  @@index([userId, problemId, createdAt])
+  @@index([userId, createdAt])
+}
+
+model Solution {
+  id          String   @id @default(cuid())
+  userId      String
+  problemId   String
+  language    String   @default("typescript")
+  code        String
+  pseudocode  String?
+  scratchpad  String?
+  timeComplexity  String?
+  spaceComplexity String?
+  explanation String?
+  updatedAt   DateTime @updatedAt
+
+  user     User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  problem  Problem           @relation(fields: [problemId], references: [id], onDelete: Cascade)
+  versions SolutionVersion[]
+
+  @@unique([userId, problemId, language])
+}
+
+model SolutionVersion {
+  id         String   @id @default(cuid())
+  solutionId String
+  code       String
+  label      String?
+  createdAt  DateTime @default(now())
+
+  solution Solution @relation(fields: [solutionId], references: [id], onDelete: Cascade)
+
+  @@index([solutionId, createdAt])
+}
+
+model TestCase {
+  id             String   @id @default(cuid())
+  problemId      String
+  name           String
+  input          String
+  expectedOutput String
+  isCustom       Boolean  @default(true)
+  createdAt      DateTime @default(now())
+
+  problem Problem @relation(fields: [problemId], references: [id], onDelete: Cascade)
+}
+
+model MasteryRecord {
+  id                String   @id @default(cuid())
+  userId            String
+  entityType        String   // PROBLEM | CONCEPT | PATTERN | CURRICULUM_PHASE
+  entityKey         String   // unique string key per type+id
+  problemId         String?
+  conceptId         String?
+  patternId         String?
+  level             String   @default("L0") // L0..L5
+  score             Int      @default(0) // 0..100 evidence score
+  explanation       String   @default("Not attempted yet.")
+  independentCount  Int      @default(0)
+  assistedCount     Int      @default(0)
+  revisionPassCount Int      @default(0)
+  revisionFailCount Int      @default(0)
+  lastEvidenceAt    DateTime?
+  updatedAt         DateTime @updatedAt
+
+  user    User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  problem Problem? @relation(fields: [problemId], references: [id], onDelete: Cascade)
+  concept Concept? @relation(fields: [conceptId], references: [id], onDelete: Cascade)
+  pattern Pattern? @relation(fields: [patternId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, entityType, entityKey])
+  @@index([userId, entityType, level])
+}
+
+model RevisionSchedule {
+  id               String   @id @default(cuid())
+  userId           String
+  problemId        String
+  mode             String   @default("SOLVE_AGAIN")
+  intervalDays     Int      @default(1)
+  stepIndex        Int      @default(0)
+  easeFactor       Float    @default(2.5)
+  dueDate          DateTime
+  lastReviewedAt   DateTime?
+  status           String   @default("PENDING") // PENDING | COMPLETED | SNOOZED
+  estimatedMinutes Int      @default(20)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  user     User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  problem  Problem           @relation(fields: [problemId], references: [id], onDelete: Cascade)
+  attempts RevisionAttempt[]
+
+  @@unique([userId, problemId])
+  @@index([userId, dueDate, status])
+}
+
+model RevisionAttempt {
+  id              String   @id @default(cuid())
+  userId          String
+  scheduleId      String
+  mode            String
+  passed          Boolean
+  wasIndependent  Boolean
+  durationSeconds Int      @default(0)
+  confidenceScore Int      @default(3) // 1..5
+  notes           String?
+  previousIntervalDays Int
+  nextIntervalDays     Int
+  createdAt       DateTime @default(now())
+
+  user     User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  schedule RevisionSchedule @relation(fields: [scheduleId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model StudySession {
+  id              String   @id @default(cuid())
+  userId          String
+  dailyPlanId     String?
+  mode            String   @default("GUIDED")
+  plannedMinutes  Int      @default(90)
+  actualSeconds   Int      @default(0)
+  status          String   @default("ACTIVE") // ACTIVE | PAUSED | COMPLETED | ABANDONED
+  startedAt       DateTime @default(now())
+  pausedAt        DateTime?
+  completedAt     DateTime?
+  reflection      String?
+
+  user      User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  dailyPlan DailyPlan? @relation(fields: [dailyPlanId], references: [id], onDelete: SetNull)
+  attempts  Attempt[]
+}
+
+model DailyPlan {
+  id              String   @id @default(cuid())
+  userId          String
+  dateKey         String   // YYYY-MM-DD in user's configured timezone
+  mode            String   @default("GUIDED")
+  availableMinutes Int     @default(90)
+  summary         String
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  user     User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tasks    DailyPlanTask[]
+  sessions StudySession[]
+
+  @@unique([userId, dateKey])
+}
+
+model DailyPlanTask {
+  id               String   @id @default(cuid())
+  dailyPlanId      String
+  taskType         String   // CONCEPT | RESOURCE | PROBLEM | REVISION | REFLECTION | ASSESSMENT
+  targetId         String
+  title            String
+  reason           String
+  estimatedMinutes Int      @default(20)
+  status           String   @default("PENDING") // PENDING | IN_PROGRESS | COMPLETED | SKIPPED | RESCHEDULED
+  orderIndex       Int
+  completedAt      DateTime?
+  metadataJson     String   @default("{}")
+
+  dailyPlan DailyPlan @relation(fields: [dailyPlanId], references: [id], onDelete: Cascade)
+
+  @@index([dailyPlanId, orderIndex])
+}
+
+model Note {
+  id          String   @id @default(cuid())
+  userId      String
+  title       String
+  content     String
+  problemId   String?
+  conceptId   String?
+  patternId   String?
+  tagsJson    String   @default("[]")
+  offlineOnly Boolean  @default(false)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  user    User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  problem Problem? @relation(fields: [problemId], references: [id], onDelete: SetNull)
+  concept Concept? @relation(fields: [conceptId], references: [id], onDelete: SetNull)
+  pattern Pattern? @relation(fields: [patternId], references: [id], onDelete: SetNull)
+
+  @@index([userId, updatedAt])
+}
+
+model Mistake {
+  id                 String   @id @default(cuid())
+  userId             String
+  problemId          String?
+  category           String   // MistakeCategory
+  originalApproach   String
+  whatWentWrong      String
+  correctReasoning   String
+  preventionStrategy String
+  codeSnippet        String?
+  tagsJson           String   @default("[]")
+  recurrenceCount    Int      @default(1)
+  occurredAt         DateTime @default(now())
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  user    User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  problem Problem? @relation(fields: [problemId], references: [id], onDelete: SetNull)
+
+  @@index([userId, category])
+}
+
+model Flashcard {
+  id         String   @id @default(cuid())
+  cardType   String   // DEFINITION | PATTERN | COMPLEXITY | TEMPLATE | EDGE_CASE | MISTAKE_PREVENTION
+  front      String
+  back       String
+  hint       String?
+  conceptId  String?
+  patternId  String?
+  problemId  String?
+  sourceOrigin String @default("USER")
+  dueDate    DateTime @default(now())
+  intervalDays Int    @default(1)
+  easeFactor Float    @default(2.5)
+  repetitions Int     @default(0)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  concept Concept?          @relation(fields: [conceptId], references: [id], onDelete: SetNull)
+  pattern Pattern?          @relation(fields: [patternId], references: [id], onDelete: SetNull)
+  problem Problem?          @relation(fields: [problemId], references: [id], onDelete: SetNull)
+  reviews FlashcardReview[]
+}
+
+model FlashcardReview {
+  id          String   @id @default(cuid())
+  userId      String
+  flashcardId String
+  quality     Int      // 0..5
+  createdAt   DateTime @default(now())
+
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  flashcard Flashcard @relation(fields: [flashcardId], references: [id], onDelete: Cascade)
+}
+
+model Assessment {
+  id            String   @id @default(cuid())
+  title         String
+  mode          String   // InterviewMode
+  timeLimitMins Int      @default(45)
+  isBlind       Boolean  @default(false)
+  configJson    String   @default("{}")
+  createdAt     DateTime @default(now())
+
+  attempts AssessmentAttempt[]
+}
+
+model AssessmentAttempt {
+  id                  String   @id @default(cuid())
+  userId              String
+  assessmentId        String
+  status              String   @default("IN_PROGRESS") // IN_PROGRESS | COMPLETED | ABANDONED
+  startedAt           DateTime @default(now())
+  completedAt         DateTime?
+  durationSeconds     Int      @default(0)
+  score               Float    @default(0)
+  independentCompleted Int     @default(0)
+  totalItems          Int      @default(0)
+  hintsUsed           Int      @default(0)
+  approachQuality     Int?     // 1..5
+  complexityUnderstanding Int? // 1..5
+  edgeCaseCoverage    Int?     // 1..5
+  explanationQuality  Int?     // 1..5
+  verificationSource  String   @default("USER_REPORTED")
+  answersJson         String   @default("[]")
+  feedbackJson        String   @default("{}")
+
+  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  assessment Assessment @relation(fields: [assessmentId], references: [id], onDelete: Cascade)
+
+  @@index([userId, startedAt])
+}
+
+model ActivityEvent {
+  id             String   @id @default(cuid())
+  userId         String
+  eventType      String   // STUDY_MINUTES | PROBLEM_ATTEMPTED | PROBLEM_SOLVED | INDEPENDENT_SOLVE | REVISION_COMPLETED | CONCEPT_LEARNED | ASSESSMENT_COMPLETED
+  entityId       String?
+  value          Int      @default(1)
+  localDateKey   String   // YYYY-MM-DD in user's configured timezone
+  timezone       String   @default("Asia/Kolkata")
+  dedupKey       String?  @unique // prevents double-counting
+  metadataJson   String   @default("{}")
+  occurredAt     DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, localDateKey, eventType])
+  @@index([userId, occurredAt])
+}
+
+model ImportBatch {
+  id           String   @id @default(cuid())
+  userId       String
+  sourceType   String   // CSV | XLSX | JSON | MARKDOWN | TEXT | GOOGLE_SHEET | YOUTUBE | PDF | SEED
+  sourceName   String
+  status       String   @default("PREVIEW") // PREVIEW | COMMITTED | ROLLED_BACK
+  auditJson    String   @default("{}")
+  summaryJson  String   @default("{}")
+  createdAt    DateTime @default(now())
+  committedAt  DateTime?
+  rolledBackAt DateTime?
+
+  user    User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  records ImportRecord[]
+}
+
+model ImportRecord {
+  id              String  @id @default(cuid())
+  batchId         String
+  rowIndex        Int
+  rawJson         String
+  normalizedJson  String
+  action          String  // CREATE_PROBLEM | MERGE_ALIAS | CREATE_RESOURCE | SKIP | UNRESOLVED
+  targetProblemId String?
+  targetResourceId String?
+  warning         String?
+
+  batch ImportBatch @relation(fields: [batchId], references: [id], onDelete: Cascade)
+
+  @@index([batchId, rowIndex])
+}
+
+model IntegrationSetting {
+  id               String   @id @default(cuid())
+  userId           String
+  provider         String   // AI_MENTOR | GITHUB_SYNC | CODE_RUNNER
+  enabled          Boolean  @default(false)
+  configJson       String   @default("{}") // non-secret settings
+  encryptedSecrets String?  // AES-256-GCM encrypted secrets, never returned raw to frontend
+  lastStatus       String?
+  lastTestedAt     DateTime?
+  updatedAt        DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, provider])
+}
+
+model BackupRecord {
+  id            String   @id @default(cuid())
+  userId        String?
+  filename      String
+  filePath      String
+  tier          String   @default("MANUAL") // MANUAL | DAILY | WEEKLY | MONTHLY
+  sizeBytes     Int
+  sha256        String
+  integrityOk   Boolean  @default(true)
+  notes         String?
+  createdAt     DateTime @default(now())
+
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+}

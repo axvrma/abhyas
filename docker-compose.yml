@@ -1,0 +1,67 @@
+services:
+  abhyas:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: abhyas:1.0.0
+    container_name: abhyas
+    restart: unless-stopped
+    ports:
+      - "${ABHYAS_HOST_PORT:-8460}:8080"
+    environment:
+      NODE_ENV: production
+      PORT: 8080
+      TZ: ${TZ:-Asia/Kolkata}
+      APP_ORIGIN: ${APP_ORIGIN:-https://abhyas.axvrma.com}
+      DATABASE_URL: "file:/app/data/abhyas.db"
+      DATA_DIR: /app/data
+      BACKUP_DIR: /app/backups
+      UPLOADS_DIR: /app/data/uploads
+      SESSION_SECRET: ${SESSION_SECRET:?Set a strong random 64-char SESSION_SECRET}
+      COOKIE_SECURE: ${COOKIE_SECURE:-true}
+      TRUST_PROXY: ${TRUST_PROXY:-true}
+      RUNNER_ENABLED: ${RUNNER_ENABLED:-false}
+      RUNNER_URL: ${RUNNER_URL:-}
+      AI_ENABLED: ${AI_ENABLED:-false}
+      AI_ALLOW_LOCALHOST: ${AI_ALLOW_LOCALHOST:-true}
+    volumes:
+      - ${ABHYAS_DATA_PATH:-/opt/abhyas/data}:/app/data
+      - ${ABHYAS_BACKUP_PATH:-/opt/abhyas/backups}:/app/backups
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+  # Optional isolated code runner (enable with: docker compose --profile runner up -d)
+  abhyas-runner:
+    profiles: ["runner"]
+    build:
+      context: ./infrastructure/runner
+      dockerfile: Dockerfile
+    container_name: abhyas-runner
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 64
+    mem_limit: 256m
+    cpus: "0.50"
+
+  # Optional local Ollama AI service (enable with: docker compose --profile ai up -d)
+  ollama:
+    profiles: ["ai"]
+    image: ollama/ollama:latest
+    container_name: abhyas-ollama
+    restart: unless-stopped
+    volumes:
+      - ${ABHYAS_OLLAMA_PATH:-/opt/abhyas/ollama}:/root/.ollama

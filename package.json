@@ -1,0 +1,53 @@
+{
+  "name": "abhyas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Abhyas — Personal Engineering Mastery OS for DSA & Senior Interview Preparation",
+  "packageManager": "pnpm@10.34.9",
+  "engines": {
+    "node": ">=22.20.0",
+    "pnpm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @abhyas/api dev",
+    "dev:web": "pnpm --filter @abhyas/web start",
+    "build": "pnpm --filter @abhyas/shared-types build && pnpm --filter @abhyas/learning-engine build && pnpm --filter @abhyas/analytics-engine build && pnpm --filter @abhyas/content-importer build && pnpm --filter @abhyas/web build && pnpm --filter @abhyas/api build",
+    "build:packages": "pnpm --filter './packages/*' build",
+    "test": "pnpm --filter @abhyas/learning-engine test && pnpm --filter @abhyas/analytics-engine test && pnpm --filter @abhyas/content-importer test && pnpm --filter @abhyas/api test",
+    "test:unit": "pnpm --filter @abhyas/learning-engine test && pnpm --filter @abhyas/analytics-engine test && pnpm --filter @abhyas/content-importer test",
+    "test:api": "pnpm --filter @abhyas/api test",
+    "test:e2e": "playwright test",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint .",
+    "format": "prettier --write \"**/*.{ts,html,css,scss,md,json}\"",
+    "prisma:generate": "prisma generate --schema=prisma/schema.prisma",
+    "prisma:migrate": "prisma migrate deploy --schema=prisma/schema.prisma",
+    "prisma:seed": "tsx prisma/seed.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@playwright/test": "^1.58.2",
+    "eslint": "^9.39.0",
+    "prettier": "^3.8.0",
+    "prisma": "6.19.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.50.0",
+    "vitest": "^4.1.12"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@prisma/client",
+      "@prisma/engines",
+      "argon2",
+      "better-sqlite3",
+      "esbuild",
+      "lmdb",
+      "msgpackr-extract",
+      "prisma"
+    ]
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.3"
+  }
+}

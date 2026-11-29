@@ -1,0 +1,13 @@
+{
+  "name": "@abhyas/design-tokens",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tokens.css": "./src/tokens.css"
+  },
+  "scripts": {
+    "build": "node -e \"console.log('design-tokens ready')\"",
+    "typecheck": "node -e \"console.log('design-tokens ok')\""
+  }
+}

@@ -1,0 +1,4407 @@
+[
+  {
+    "dayNumber": 1,
+    "title": "Day 1",
+    "phaseLabel": "Days 1–6: Programming fundamentals, arrays, matrices and strings",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Is a number prime",
+        "canonicalSlug": "is-a-number-prime",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1,
+        "sourceStatus": "Done"
+      },
+      {
+        "title": "Reverse a number",
+        "canonicalSlug": "reverse-integer",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2,
+        "sourceStatus": "Done",
+        "originalUrl": "https://leetcode.com/problems/reverse-integer/"
+      },
+      {
+        "title": "Inverse a number",
+        "canonicalSlug": "inverse-a-number",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3,
+        "sourceStatus": "Done"
+      },
+      {
+        "title": "Rotate a number",
+        "canonicalSlug": "rotate-a-number",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4,
+        "sourceStatus": "Done"
+      },
+      {
+        "title": "Gcd lcm",
+        "canonicalSlug": "find-greatest-common-divisor-of-array",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5,
+        "originalUrl": "https://leetcode.com/problems/find-greatest-common-divisor-of-array/"
+      }
+    ]
+  },
+  {
+    "dayNumber": 2,
+    "title": "Day 2",
+    "phaseLabel": "Days 1–6: Programming fundamentals, arrays, matrices and strings",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Prime factorization of a number",
+        "canonicalSlug": "prime-factorization-of-a-number",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1,
+        "sourceStatus": "Done"
+      },
+      {
+        "title": "Decimal to any base",
+        "canonicalSlug": "decimal-to-any-base",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2,
+        "sourceStatus": "Done"
+      },
+      {
+        "title": "Any base to decimal",
+        "canonicalSlug": "any-base-to-decimal",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3,
+        "sourceStatus": "Done"
+      },
+      {
+        "title": "Any base to any base",
+        "canonicalSlug": "any-base-to-any-base",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4,
+        "sourceStatus": "Done"
+      },
+      {
+        "title": "Bar chart",
+        "canonicalSlug": "bar-chart",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 3,
+    "title": "Day 3",
+    "phaseLabel": "Days 1–6: Programming fundamentals, arrays, matrices and strings",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Sum of two arrays",
+        "canonicalSlug": "sum-of-two-arrays",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1,
+        "sourceStatus": "Done"
+      },
+      {
+        "title": "Rotate an array",
+        "canonicalSlug": "rotate-an-array",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2,
+        "sourceStatus": "Done"
+      },
+      {
+        "title": "Inverse an array",
+        "canonicalSlug": "inverse-an-array",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3,
+        "sourceStatus": "Done"
+      },
+      {
+        "title": "Print all subarrays",
+        "canonicalSlug": "print-all-subarrays",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Print all subsets",
+        "canonicalSlug": "print-all-subsets",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 4,
+    "title": "Day 4",
+    "phaseLabel": "Days 1–6: Programming fundamentals, arrays, matrices and strings",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Binary Search",
+        "canonicalSlug": "binary-search",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Wave display",
+        "canonicalSlug": "wave-display",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Spiral display",
+        "canonicalSlug": "spiral-matrix",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3,
+        "originalUrl": "https://leetcode.com/problems/spiral-matrix/"
+      },
+      {
+        "title": "Ring rotate",
+        "canonicalSlug": "ring-rotate",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      }
+    ]
+  },
+  {
+    "dayNumber": 5,
+    "title": "Day 5",
+    "phaseLabel": "Days 1–6: Programming fundamentals, arrays, matrices and strings",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Matrix multiplication",
+        "canonicalSlug": "matrix-multiplication",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Rotate by 90 degree",
+        "canonicalSlug": "rotate-image",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2,
+        "originalUrl": "https://leetcode.com/problems/rotate-image/"
+      },
+      {
+        "title": "Diagonal traversal",
+        "canonicalSlug": "diagonal-traversal",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Exit point",
+        "canonicalSlug": "exit-point",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Saddle price",
+        "canonicalSlug": "saddle-price",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Search in sorted 2d array",
+        "canonicalSlug": "search-a-2d-matrix",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6,
+        "originalUrl": "https://leetcode.com/problems/search-a-2d-matrix/"
+      }
+    ]
+  },
+  {
+    "dayNumber": 6,
+    "title": "Day 6",
+    "phaseLabel": "Days 1–6: Programming fundamentals, arrays, matrices and strings",
+    "isGap": false,
+    "items": [
+      {
+        "title": "String theory",
+        "difficulty": "UNKNOWN",
+        "itemType": "THEORY",
+        "orderIndex": 1
+      },
+      {
+        "title": "Print all palindromic substrings",
+        "canonicalSlug": "print-all-palindromic-substrings",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "String compression",
+        "canonicalSlug": "string-compression",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Remove primes",
+        "canonicalSlug": "remove-primes",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      }
+    ]
+  },
+  {
+    "dayNumber": 7,
+    "title": "Day 7",
+    "phaseLabel": "Days 7–12: Recursion and backtracking",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Print Decreasing",
+        "canonicalSlug": "print-decreasing",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Print increasing",
+        "canonicalSlug": "print-increasing",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Print decreasing increasing",
+        "canonicalSlug": "print-decreasing-increasing",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Factorial",
+        "canonicalSlug": "factorial",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Power",
+        "canonicalSlug": "power",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Tower of hanoi",
+        "canonicalSlug": "tower-of-hanoi",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  },
+  {
+    "dayNumber": 8,
+    "title": "Day 8",
+    "phaseLabel": "Days 7–12: Recursion and backtracking",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Display array",
+        "canonicalSlug": "display-array",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Display array in reverse",
+        "canonicalSlug": "display-array-in-reverse",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Max of an array",
+        "canonicalSlug": "max-of-an-array",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "First index",
+        "canonicalSlug": "first-index",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Last index",
+        "canonicalSlug": "last-index",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "All indices of an array",
+        "canonicalSlug": "all-indices-of-an-array",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  },
+  {
+    "dayNumber": 9,
+    "title": "Day 9",
+    "phaseLabel": "Days 7–12: Recursion and backtracking",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Get subsequence",
+        "canonicalSlug": "get-subsequence",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Get kpc",
+        "canonicalSlug": "get-kpc",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Get stair paths",
+        "canonicalSlug": "climbing-stairs",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3,
+        "originalUrl": "https://leetcode.com/problems/climbing-stairs/"
+      },
+      {
+        "title": "Get maze paths",
+        "canonicalSlug": "unique-paths",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4,
+        "originalUrl": "https://leetcode.com/problems/unique-paths/"
+      },
+      {
+        "title": "Get maze paths with multiple jumps",
+        "canonicalSlug": "get-maze-paths-with-multiple-jumps",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 10,
+    "title": "Day 10",
+    "phaseLabel": "Days 7–12: Recursion and backtracking",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Print subsequence",
+        "canonicalSlug": "print-subsequence",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Print kpc",
+        "canonicalSlug": "print-kpc",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Print stair paths",
+        "canonicalSlug": "print-stair-paths",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Print maze paths",
+        "canonicalSlug": "print-maze-paths",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Print maze path with multiple jumps",
+        "canonicalSlug": "print-maze-path-with-multiple-jumps",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 11,
+    "title": "Day 11",
+    "phaseLabel": "Days 7–12: Recursion and backtracking",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Print permutations",
+        "canonicalSlug": "print-permutations",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Print encodings",
+        "canonicalSlug": "print-encodings",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Target sum subsets",
+        "canonicalSlug": "target-sum-subsets",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Flood fill",
+        "canonicalSlug": "flood-fill",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      }
+    ]
+  },
+  {
+    "dayNumber": 12,
+    "title": "Day 12",
+    "phaseLabel": "Days 7–12: Recursion and backtracking",
+    "isGap": false,
+    "items": [
+      {
+        "title": "N Queens",
+        "canonicalSlug": "n-queens",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Knights tour",
+        "canonicalSlug": "knights-tour",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Time and space theory",
+        "difficulty": "UNKNOWN",
+        "itemType": "THEORY",
+        "orderIndex": 3
+      }
+    ]
+  },
+  {
+    "dayNumber": 13,
+    "title": "Day 13",
+    "phaseLabel": "Days 13–15: Searching and sorting",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Bubble sort",
+        "canonicalSlug": "bubble-sort",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Selection sort",
+        "canonicalSlug": "selection-sort",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Insertion sort",
+        "canonicalSlug": "insertion-sort",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Merge two sorted arrays",
+        "canonicalSlug": "merge-two-sorted-arrays",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Merge sort",
+        "canonicalSlug": "merge-sort",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 14,
+    "title": "Day 14",
+    "phaseLabel": "Days 13–15: Searching and sorting",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Sort 01",
+        "canonicalSlug": "sort-01",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Partition an array",
+        "canonicalSlug": "partition-an-array",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Quick sort",
+        "canonicalSlug": "quick-sort",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Quick Select",
+        "canonicalSlug": "quickselect",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Sort 012",
+        "canonicalSlug": "sort-012",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Count sort",
+        "canonicalSlug": "count-sort",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Radix sort",
+        "canonicalSlug": "radix-sort",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      },
+      {
+        "title": "Sort dates",
+        "canonicalSlug": "sort-dates",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 8
+      }
+    ]
+  },
+  {
+    "dayNumber": 15,
+    "title": "Day 15",
+    "phaseLabel": "Days 13–15: Searching and sorting (transitions into Stacks on Day 15)",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Pivot in sorted and rotated array",
+        "canonicalSlug": "pivot-in-sorted-and-rotated-array",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Duplicate brackets",
+        "canonicalSlug": "duplicate-brackets",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Balanced brackets",
+        "canonicalSlug": "valid-parentheses",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Next greater element to the right",
+        "canonicalSlug": "next-greater-element-to-the-right",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      }
+    ]
+  },
+  {
+    "dayNumber": 16,
+    "title": "Day 16",
+    "phaseLabel": "Days 15–23: Stacks, queues and linked lists",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Stock span",
+        "canonicalSlug": "stock-span",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Largest area histogram",
+        "canonicalSlug": "largest-rectangle-in-histogram",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Sliding window max",
+        "canonicalSlug": "sliding-window-maximum",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Infix evaluations",
+        "canonicalSlug": "infix-evaluations",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Infix conversions",
+        "canonicalSlug": "infix-conversions",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 17,
+    "title": "Day 17",
+    "phaseLabel": "Days 15–23: Stacks, queues and linked lists",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Postfix evaluations and conversions",
+        "canonicalSlug": "postfix-evaluations-and-conversions",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Prefix evaluations and conversions",
+        "canonicalSlug": "prefix-evaluations-and-conversions",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Celebrity problem",
+        "canonicalSlug": "celebrity-problem",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Smallest number following pattern",
+        "canonicalSlug": "smallest-number-following-pattern",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Normal stack",
+        "canonicalSlug": "normal-stack",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Dynamic stack",
+        "canonicalSlug": "dynamic-stack",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  },
+  {
+    "dayNumber": 18,
+    "title": "Day 18",
+    "phaseLabel": "Days 15–23: Stacks, queues and linked lists",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Min Stack - 1",
+        "canonicalSlug": "min-stack-1",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Min Stack - 2",
+        "canonicalSlug": "min-stack-2",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Normal queue",
+        "canonicalSlug": "normal-queue",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Dynamic queue",
+        "canonicalSlug": "dynamic-queue",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Queue to stack adapter",
+        "canonicalSlug": "queue-to-stack-adapter",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Stack to queue adapter",
+        "canonicalSlug": "stack-to-queue-adapter",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Two Stacks in an array",
+        "canonicalSlug": "two-stacks-in-an-array",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      }
+    ]
+  },
+  {
+    "dayNumber": 19,
+    "title": "Day 19",
+    "phaseLabel": "Days 15–23: Stacks, queues and linked lists",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Add last a linkedlist",
+        "canonicalSlug": "add-last-a-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Display linkedlist",
+        "canonicalSlug": "display-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Add first in linkedlist",
+        "canonicalSlug": "add-first-in-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Add at index in linkedlist",
+        "canonicalSlug": "add-at-index-in-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Get first in linkedlist",
+        "canonicalSlug": "get-first-in-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Get last in linkedlist",
+        "canonicalSlug": "get-last-in-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Get at index in linkedlist",
+        "canonicalSlug": "get-at-index-in-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      },
+      {
+        "title": "Remove first from linkedlist",
+        "canonicalSlug": "remove-first-from-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 8
+      },
+      {
+        "title": "Remove last from linkedlist",
+        "canonicalSlug": "remove-last-from-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 9
+      },
+      {
+        "title": "Remove at index in linkedlist",
+        "canonicalSlug": "remove-at-index-in-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 10
+      }
+    ]
+  },
+  {
+    "dayNumber": 20,
+    "title": "Day 20",
+    "phaseLabel": "Days 15–23: Stacks, queues and linked lists",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Reverse a linkedlist - pi",
+        "canonicalSlug": "reverse-a-linked-list-pi",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Reverse a linkedlist - di",
+        "canonicalSlug": "reverse-a-linked-list-di",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Linkedlist to stack adapter",
+        "canonicalSlug": "linked-list-to-stack-adapter",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Linkedlist to queue adapter",
+        "canonicalSlug": "linked-list-to-queue-adapter",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Kth node from end",
+        "canonicalSlug": "kth-node-from-end",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Mid of linkedlist",
+        "canonicalSlug": "mid-of-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  },
+  {
+    "dayNumber": 21,
+    "title": "Day 21",
+    "phaseLabel": "Days 15–23: Stacks, queues and linked lists",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Merge two sorted linkedlist",
+        "canonicalSlug": "merge-two-sorted-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Merge sort a linkedlist",
+        "canonicalSlug": "merge-sort-a-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Odd even linkedlist",
+        "canonicalSlug": "odd-even-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "K reverse a linkedlist",
+        "canonicalSlug": "k-reverse-a-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Display reverse a linkedlist",
+        "canonicalSlug": "display-reverse-a-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Reverse linkedlist pointer recursive",
+        "canonicalSlug": "reverse-linked-list-pointer-recursive",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  },
+  {
+    "dayNumber": 22,
+    "title": "Day 22",
+    "phaseLabel": "Days 15–23: Stacks, queues and linked lists",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Is linkedlist a palindrome",
+        "canonicalSlug": "is-linked-list-a-palindrome",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Reverse linkedlist data recursive",
+        "canonicalSlug": "reverse-linked-list-data-recursive",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Fold a linkedlist",
+        "canonicalSlug": "fold-a-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Add two linkedlists",
+        "canonicalSlug": "add-two-linkedlists",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      }
+    ]
+  },
+  {
+    "dayNumber": 23,
+    "title": "Day 23",
+    "phaseLabel": "Days 15–23: Stacks, queues and linked lists",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Intersection of two linkedlists",
+        "canonicalSlug": "intersection-of-two-linkedlists",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Detect loop in a linkedlist",
+        "canonicalSlug": "detect-loop-in-a-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Clone a linkedlist",
+        "canonicalSlug": "clone-a-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Split circular linkedlist",
+        "canonicalSlug": "split-circular-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      }
+    ]
+  },
+  {
+    "dayNumber": 24,
+    "title": "Day 24",
+    "phaseLabel": "Days 24–36: Generic trees, binary trees and binary search trees",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Generic tree constructor",
+        "canonicalSlug": "generic-tree-constructor",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Generic tree display",
+        "canonicalSlug": "generic-tree-display",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Size, max in generic tree",
+        "canonicalSlug": "size-max-in-generic-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Height of a generic tree",
+        "canonicalSlug": "height-of-a-generic-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Traversals in a generic tree",
+        "canonicalSlug": "traversals-in-a-generic-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Level order traversal",
+        "canonicalSlug": "binary-tree-level-order-traversal",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  },
+  {
+    "dayNumber": 25,
+    "title": "Day 25",
+    "phaseLabel": "Days 24–36: Generic trees, binary trees and binary search trees",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Level order linewise",
+        "canonicalSlug": "level-order-linewise",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "level order linewise zigzag",
+        "canonicalSlug": "level-order-linewise-zigzag",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Mirror a generic tree",
+        "canonicalSlug": "mirror-a-generic-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Linearize a generic tree",
+        "canonicalSlug": "linearize-a-generic-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Find in generic tree",
+        "canonicalSlug": "find-in-generic-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Node to root path in generic tree",
+        "canonicalSlug": "node-to-root-path-in-generic-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  },
+  {
+    "dayNumber": 26,
+    "title": "Day 26",
+    "phaseLabel": "Days 24–36: Generic trees, binary trees and binary search trees",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Lowest common ancestor",
+        "canonicalSlug": "lowest-common-ancestor",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Distance between two nodes",
+        "canonicalSlug": "distance-between-two-nodes",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Are trees similar in shape",
+        "canonicalSlug": "are-trees-similar-in-shape",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Is generic tree symmetric",
+        "canonicalSlug": "is-generic-tree-symmetric",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Multisolver",
+        "canonicalSlug": "multisolver",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 27,
+    "title": "Day 27",
+    "phaseLabel": "Days 24–36: Generic trees, binary trees and binary search trees",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Predecessor and successor of a node in generic tree",
+        "canonicalSlug": "predecessor-and-successor-of-a-node-in-generic-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Ceil and floor in generic tree",
+        "canonicalSlug": "ceil-and-floor-in-generic-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Kth largest in generic tree",
+        "canonicalSlug": "kth-largest-in-generic-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Node with maximum subtree sum",
+        "canonicalSlug": "node-with-maximum-subtree-sum",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      }
+    ]
+  },
+  {
+    "dayNumber": 28,
+    "title": "Day 28",
+    "phaseLabel": "Days 24–36: Generic trees, binary trees and binary search trees",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Diameter of a generic tree",
+        "canonicalSlug": "diameter-of-a-generic-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Iterative preorder and post order of a generic tree",
+        "canonicalSlug": "iterative-preorder-and-post-order-of-a-generic-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Iterable and iterator",
+        "difficulty": "UNKNOWN",
+        "itemType": "THEORY",
+        "orderIndex": 3
+      }
+    ]
+  },
+  {
+    "dayNumber": 29,
+    "title": "Day 29",
+    "phaseLabel": "Days 24–36: Generic trees, binary trees and binary search trees",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Binary tree constructor and display",
+        "canonicalSlug": "binary-tree-constructor-and-display",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Size, sum, max and height of binarytree",
+        "canonicalSlug": "size-sum-max-and-height-of-binarytree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Level order traversal in binary tree",
+        "canonicalSlug": "binary-tree-level-order-traversal",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Iterative pre post and in order of binary tree",
+        "canonicalSlug": "iterative-pre-post-and-in-order-of-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Find and node to root path in binary tree",
+        "canonicalSlug": "find-and-node-to-root-path-in-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Print k levels down",
+        "canonicalSlug": "print-k-levels-down",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Print nodes k distance away",
+        "canonicalSlug": "print-nodes-k-distance-away",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      }
+    ]
+  },
+  {
+    "dayNumber": 30,
+    "title": "Day 30",
+    "phaseLabel": "Days 24–36: Generic trees, binary trees and binary search trees",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Path to leaf to root in range",
+        "canonicalSlug": "path-to-leaf-to-root-in-range",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Transform to left cloned tree",
+        "canonicalSlug": "transform-to-left-cloned-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Transform back to normal",
+        "canonicalSlug": "transform-back-to-normal",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Print single child nodes",
+        "canonicalSlug": "print-single-child-nodes",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Remove leaves in a binary tree",
+        "canonicalSlug": "remove-leaves-in-a-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 31,
+    "title": "Day 31",
+    "phaseLabel": "Days 24–36: Generic trees, binary trees and binary search trees",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Diameter of a binary tree",
+        "canonicalSlug": "diameter-of-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Tilt of a binary tree",
+        "canonicalSlug": "tilt-of-a-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Is a binary search tree",
+        "canonicalSlug": "is-a-binary-search-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Is balanced tree",
+        "canonicalSlug": "is-balanced-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Largest bst in a binary tree",
+        "canonicalSlug": "largest-bst-in-a-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 32,
+    "title": "Day 32",
+    "phaseLabel": "Days 24–36: Generic trees, binary trees and binary search trees",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Left view of a binary tree",
+        "canonicalSlug": "left-view-of-a-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Right view of a binary tree",
+        "canonicalSlug": "binary-tree-right-side-view",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Top view of a binary tree",
+        "canonicalSlug": "top-view-of-a-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Bottom view of a binary tree",
+        "canonicalSlug": "bottom-view-of-a-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Vertical order of a binary tree",
+        "canonicalSlug": "vertical-order-of-a-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Diagonal traversal of a binary tree",
+        "canonicalSlug": "diagonal-traversal-of-a-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Boundary traversal of a binary tree",
+        "canonicalSlug": "boundary-traversal-of-a-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      }
+    ]
+  },
+  {
+    "dayNumber": 33,
+    "title": "Day 33",
+    "phaseLabel": "Days 24–36: Generic trees, binary trees and binary search trees",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Reverse level order",
+        "canonicalSlug": "binary-tree-level-order-traversal-ii",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Clone a binary tree with random pointer",
+        "canonicalSlug": "clone-a-binary-tree-with-random-pointer",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Convert binary tree to linkedlist",
+        "canonicalSlug": "convert-binary-tree-to-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Convert binary tree to doubly linkedlist",
+        "canonicalSlug": "convert-binary-tree-to-doubly-linked-list",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Largest zigzag path in binary tree",
+        "canonicalSlug": "largest-zigzag-path-in-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 34,
+    "title": "Day 34",
+    "phaseLabel": "Days 24–36: Generic trees, binary trees and binary search trees",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Max product splitted binary tree",
+        "canonicalSlug": "max-product-splitted-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "serialize and deserialize a binary tree",
+        "canonicalSlug": "serialize-and-deserialize-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Size, sum ,max, min, find in bst",
+        "canonicalSlug": "size-sum-max-min-find-in-bst",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Add node in bst",
+        "canonicalSlug": "add-node-in-bst",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Remove node in bst",
+        "canonicalSlug": "remove-node-in-bst",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 35,
+    "title": "Day 35",
+    "phaseLabel": "Days 24–36: Generic trees, binary trees and binary search trees",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Replace with sum of larger",
+        "canonicalSlug": "replace-with-sum-of-larger",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Lowest common ancestor of binary tree",
+        "canonicalSlug": "lowest-common-ancestor-of-a-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Print in range of bst",
+        "canonicalSlug": "print-in-range-of-bst",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Target sum pair in bst",
+        "canonicalSlug": "target-sum-pair-in-bst",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Construct bst with pre and post order",
+        "canonicalSlug": "construct-bst-with-pre-and-post-order",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "construct bst with pre and in order",
+        "canonicalSlug": "construct-bst-with-pre-and-in-order",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "construct bst with in and post order",
+        "canonicalSlug": "construct-bst-with-in-and-post-order",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      }
+    ]
+  },
+  {
+    "dayNumber": 36,
+    "title": "Day 36",
+    "phaseLabel": "Days 24–36: Generic trees, binary trees and binary search trees",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Kth smallest element in a binary tree",
+        "canonicalSlug": "kth-smallest-element-in-a-binary-tree",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Conversion of sorted dll to bst",
+        "canonicalSlug": "conversion-of-sorted-dll-to-bst",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Merge two bst's",
+        "canonicalSlug": "merge-two-bsts",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Pre Order Morris traversal",
+        "canonicalSlug": "pre-order-morris-traversal",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Inorder Morris traversal",
+        "canonicalSlug": "inorder-morris-traversal",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 37,
+    "title": "Day 37",
+    "phaseLabel": "Days 37–46: Hash maps, heaps and sliding windows",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Hashmap introduction",
+        "difficulty": "UNKNOWN",
+        "itemType": "THEORY",
+        "orderIndex": 1
+      },
+      {
+        "title": "Highest frequency character",
+        "canonicalSlug": "highest-frequency-character",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Get common elements - 1",
+        "canonicalSlug": "get-common-elements-1",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Get common elements - 2",
+        "canonicalSlug": "get-common-elements-2",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Longest consecutive sequence of elements",
+        "canonicalSlug": "longest-consecutive-sequence",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 38,
+    "title": "Day 38",
+    "phaseLabel": "Days 37–46: Hash maps, heaps and sliding windows",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Introduction to heap",
+        "difficulty": "UNKNOWN",
+        "itemType": "THEORY",
+        "orderIndex": 1
+      },
+      {
+        "title": "K largest elements",
+        "canonicalSlug": "k-largest-elements",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Sort k sorted array",
+        "canonicalSlug": "sort-k-sorted-array",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Median priority queue",
+        "canonicalSlug": "median-from-data-stream",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Merge k sorted lists",
+        "canonicalSlug": "merge-k-sorted-lists",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 39,
+    "title": "Day 39",
+    "phaseLabel": "Days 37–46: Hash maps, heaps and sliding windows",
+    "isGap": false,
+    "items": [
+      {
+        "title": "LRU cache",
+        "canonicalSlug": "lru-cache",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Number of employees under every manager",
+        "canonicalSlug": "number-of-employees-under-every-manager",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Find itinerary from tickets",
+        "canonicalSlug": "find-itinerary-from-tickets",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Check if an array can be divided into pairs whose sum is divisible by k",
+        "canonicalSlug": "check-if-an-array-can-be-divided-into-pairs-whose-sum-is-divisible-by-k",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Count Distinct Elements In Every Window Of Size K",
+        "canonicalSlug": "count-distinct-elements-in-every-window-of-size-k",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 40,
+    "title": "Day 40",
+    "phaseLabel": "Days 37–46: Hash maps, heaps and sliding windows",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Largest Subarray With Zero Sum",
+        "canonicalSlug": "largest-subarray-with-zero-sum",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Count Of All Subarrays With Zero Sum",
+        "canonicalSlug": "count-of-all-subarrays-with-zero-sum",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Largest Subarray With Contiguous Elements",
+        "canonicalSlug": "largest-subarray-with-contiguous-elements",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Smallest Substring Of A String Containing All Characters Of Another String",
+        "canonicalSlug": "minimum-window-substring",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Longest Substring With Non Repeating Characters",
+        "canonicalSlug": "longest-substring-without-repeating-characters",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Count Of Substrings Having All Unique Characters",
+        "canonicalSlug": "count-of-substrings-having-all-unique-characters",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Longest Substring With Exactly K Unique Characters",
+        "canonicalSlug": "longest-substring-with-k-distinct-characters",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      },
+      {
+        "title": "Count Of Substrings With Exactly K Unique Characters",
+        "canonicalSlug": "count-of-substrings-with-exactly-k-unique-characters",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 8
+      }
+    ]
+  },
+  {
+    "dayNumber": 41,
+    "title": "Day 41",
+    "phaseLabel": "Days 37–46: Hash maps, heaps and sliding windows",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Maximum Consecutive Ones - 1",
+        "canonicalSlug": "maximum-consecutive-ones-1",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Maximum Consecutive Ones - 2",
+        "canonicalSlug": "maximum-consecutive-ones-2",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Longest Substring With At Most K Unique Characters",
+        "canonicalSlug": "longest-substring-with-at-most-k-unique-characters",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Count Of Substrings Having At Most K Unique Characters",
+        "canonicalSlug": "count-of-substrings-having-at-most-k-unique-characters",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Find all anagrams in a string",
+        "canonicalSlug": "find-all-anagrams-in-a-string",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Valid anagram",
+        "canonicalSlug": "valid-anagram",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Group anagram",
+        "canonicalSlug": "group-anagrams",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      },
+      {
+        "title": "Group shifted string",
+        "canonicalSlug": "group-shifted-string",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 8
+      },
+      {
+        "title": "Isomorphic strings",
+        "canonicalSlug": "isomorphic-strings",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 9
+      }
+    ]
+  },
+  {
+    "dayNumber": 42,
+    "title": "Day 42",
+    "phaseLabel": "Days 37–46: Hash maps, heaps and sliding windows",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Count Of Subarrays Having Sum Equals To K",
+        "canonicalSlug": "count-of-subarrays-having-sum-equals-to-k",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Longest Subarray With Sum Divisible By K",
+        "canonicalSlug": "longest-subarray-with-sum-divisible-by-k",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Count Of Subarrays With Sum Divisible By K",
+        "canonicalSlug": "count-of-subarrays-with-sum-divisible-by-k",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Longest Subarray With Equal Number Of Zeroes And Ones",
+        "canonicalSlug": "longest-subarray-with-equal-number-of-zeroes-and-ones",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Count Of Subarrays With Equal Number Of Zeroes And Ones",
+        "canonicalSlug": "count-of-subarrays-with-equal-number-of-zeroes-and-ones",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Longest Subarray With Equal Number Of 0s 1s And 2s",
+        "canonicalSlug": "longest-subarray-with-equal-number-of-0s-1s-and-2s",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Count Of Subarrays With Equal Number Of 0s 1s And 2s",
+        "canonicalSlug": "count-of-subarrays-with-equal-number-of-0s-1s-and-2s",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      },
+      {
+        "title": "Pairs With Equal Sum",
+        "canonicalSlug": "pairs-with-equal-sum",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 8
+      }
+    ]
+  },
+  {
+    "dayNumber": 43,
+    "title": "Day 43",
+    "phaseLabel": "Days 37–46: Hash maps, heaps and sliding windows",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Recurring Sequence In A Fraction",
+        "canonicalSlug": "recurring-sequence-in-a-fraction",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Rabbits In The Forest",
+        "canonicalSlug": "rabbits-in-the-forest",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Double Pair Array",
+        "canonicalSlug": "double-pair-array",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Check Arithmetic Sequence",
+        "canonicalSlug": "check-arithmetic-sequence",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Smallest Subarray With All Occurrences Of The Most Frequent Element",
+        "canonicalSlug": "smallest-subarray-with-all-occurrences-of-the-most-frequent-element",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Task Completion",
+        "canonicalSlug": "task-completion",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Pairs With Given Sum In Two Sorted Matrices",
+        "canonicalSlug": "pairs-with-given-sum-in-two-sorted-matrices",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      }
+    ]
+  },
+  {
+    "dayNumber": 44,
+    "title": "Day 44",
+    "phaseLabel": "Days 37–46: Hash maps, heaps and sliding windows",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Quadruplet Sum",
+        "canonicalSlug": "4sum",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Quadruplet Sum - 2",
+        "canonicalSlug": "4sum-ii",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Powerful Number",
+        "canonicalSlug": "powerful-number",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Subdomain Visit Count",
+        "canonicalSlug": "subdomain-visit-count",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "First Non-repeating Character",
+        "canonicalSlug": "first-unique-character-in-a-string",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Max Frequency Stack",
+        "canonicalSlug": "maximum-frequency-stack",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Encode And Decode Tinyurl",
+        "canonicalSlug": "encode-and-decode-tinyurl",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      }
+    ]
+  },
+  {
+    "dayNumber": 45,
+    "title": "Day 45",
+    "phaseLabel": "Days 37–46: Hash maps, heaps and sliding windows",
+    "isGap": false,
+    "items": [
+      {
+        "title": "The Skyline Problem",
+        "canonicalSlug": "the-skyline-problem",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Insert Delete Getrandom O(1)",
+        "canonicalSlug": "insert-delete-getrandom-o-1",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Insert Delete Getrandom O(1) - Duplicates Allowed",
+        "canonicalSlug": "insert-delete-getrandom-o-1-duplicates-allowed",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Random Pick With Blacklist",
+        "canonicalSlug": "random-pick-with-blacklist",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Avoid Flood In The City",
+        "canonicalSlug": "avoid-flood-in-the-city",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Pairs Of Non Coinciding Points",
+        "canonicalSlug": "pairs-of-non-coinciding-points",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  },
+  {
+    "dayNumber": 46,
+    "title": "Day 46",
+    "phaseLabel": "Days 37–46: Hash maps, heaps and sliding windows",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Line Reflection",
+        "canonicalSlug": "line-reflection",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Longest Substring With At Most Two Distinct Characters",
+        "canonicalSlug": "longest-substring-with-at-most-two-distinct-characters",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Minimum Cost To Connect Sticks",
+        "canonicalSlug": "minimum-cost-to-connect-sticks",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Reorganize String",
+        "canonicalSlug": "reorganize-string",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Snap Shot Array",
+        "canonicalSlug": "snap-shot-array",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Minimum Number Of Refueling Stops",
+        "canonicalSlug": "minimum-number-of-refueling-stops",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  },
+  {
+    "dayNumber": 47,
+    "title": "Day 47",
+    "phaseLabel": "Days 47–49: Graph fundamentals",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Has Path?",
+        "canonicalSlug": "has-path",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Print All Paths",
+        "canonicalSlug": "print-all-paths",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Multisolver - Smallest, Longest, Ceil, Floor, Kthlargest Path",
+        "canonicalSlug": "multisolver-smallest-longest-ceil-floor-kthlargest-path",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Get Connected Components Of A Graph",
+        "canonicalSlug": "get-connected-components-of-a-graph",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      }
+    ]
+  },
+  {
+    "dayNumber": 48,
+    "title": "Day 48",
+    "phaseLabel": "Days 47–49: Graph fundamentals",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Is Graph Connected",
+        "canonicalSlug": "is-graph-connected",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Number Of Islands",
+        "canonicalSlug": "number-of-islands",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Perfect Friends",
+        "canonicalSlug": "perfect-friends",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Hamiltonian Path And Cycle",
+        "canonicalSlug": "hamiltonian-path-and-cycle",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Breadth First Traversal",
+        "canonicalSlug": "breadth-first-traversal",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Is Graph Cyclic",
+        "canonicalSlug": "is-graph-cyclic",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  },
+  {
+    "dayNumber": 49,
+    "title": "Day 49",
+    "phaseLabel": "Days 47–49: Graph fundamentals",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Is Graph Bipartite",
+        "canonicalSlug": "is-graph-bipartite",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Spread Of Infection",
+        "canonicalSlug": "spread-of-infection",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Shortest Path In Weights",
+        "canonicalSlug": "shortest-path-in-weights",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Minimum Wire Required To Connect All Pcs",
+        "canonicalSlug": "minimum-wire-required-to-connect-all-pcs",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Order Of Compilation",
+        "canonicalSlug": "order-of-compilation",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Iterative Depth First Traversal",
+        "canonicalSlug": "iterative-depth-first-traversal",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  },
+  {
+    "dayNumber": 50,
+    "title": "Day 50",
+    "phaseLabel": "Days 50–59: Dynamic programming and advanced backtracking",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Fibonacci - dp",
+        "canonicalSlug": "fibonacci-number",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1,
+        "originalUrl": "https://leetcode.com/problems/fibonacci-number/"
+      },
+      {
+        "title": "Climb stairs",
+        "canonicalSlug": "climbing-stairs",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Climb stairs with multiple jumps",
+        "canonicalSlug": "climb-stairs-with-multiple-jumps",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Climb stairs with minimum jumps",
+        "canonicalSlug": "climb-stairs-with-minimum-jumps",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      }
+    ]
+  },
+  {
+    "dayNumber": 51,
+    "title": "Day 51",
+    "phaseLabel": "Days 50–59: Dynamic programming and advanced backtracking",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Min Cost in maze traversal",
+        "canonicalSlug": "min-cost-in-maze-traversal",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Goldmine",
+        "canonicalSlug": "goldmine",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Target sum subsets dp",
+        "canonicalSlug": "target-sum-subsets-dp",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Kadanes algorithm",
+        "canonicalSlug": "kadanes-algorithm",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Maximum Difference Of Zeros And Ones In Binary String",
+        "canonicalSlug": "maximum-difference-of-zeros-and-ones-in-binary-string",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 52,
+    "title": "Day 52",
+    "phaseLabel": "Days 50–59: Dynamic programming and advanced backtracking",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Coin change combination",
+        "canonicalSlug": "coin-change-combination",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Coin change permutation",
+        "canonicalSlug": "coin-change-permutation",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Zero one knapsack",
+        "canonicalSlug": "0-1-knapsack",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Tiling with 2*1 tiles",
+        "canonicalSlug": "tiling-with-2-1-tiles",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Count Binary Strings",
+        "canonicalSlug": "count-binary-strings",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Count encodings",
+        "canonicalSlug": "count-encodings",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  },
+  {
+    "dayNumber": 53,
+    "title": "Day 53",
+    "phaseLabel": "Days 50–59: Dynamic programming and advanced backtracking",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Count a+b+c+ subsequence",
+        "canonicalSlug": "count-a-b-c-subsequence",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Maximum sum non-adjacent elements",
+        "canonicalSlug": "maximum-sum-non-adjacent-elements",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Paint house",
+        "canonicalSlug": "paint-house",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Paint fence",
+        "canonicalSlug": "paint-fence",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Friends partition",
+        "canonicalSlug": "friends-partition",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Partition into partitions",
+        "canonicalSlug": "partition-into-partitions",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  },
+  {
+    "dayNumber": 54,
+    "title": "Day 54",
+    "phaseLabel": "Days 50–59: Dynamic programming and advanced backtracking",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Stock Buy Sell - 1",
+        "canonicalSlug": "stock-buy-sell-1",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Stock Buy Sell - 2",
+        "canonicalSlug": "stock-buy-sell-2",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Stock Buy Sell - 3",
+        "canonicalSlug": "stock-buy-sell-3",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Stock Buy Sell - 4",
+        "canonicalSlug": "stock-buy-sell-4",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Stock Buy Sell - 5",
+        "canonicalSlug": "stock-buy-sell-5",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Stock Buy Sell - 6",
+        "canonicalSlug": "stock-buy-sell-6",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  },
+  {
+    "dayNumber": 55,
+    "title": "Day 55",
+    "phaseLabel": "Days 50–59: Dynamic programming and advanced backtracking",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Coin Change - Combinations - 1",
+        "canonicalSlug": "coin-change-combinations-1",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Coin Change - Combinations - 2",
+        "canonicalSlug": "coin-change-combinations-2",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Coin Change - Permutations - 1",
+        "canonicalSlug": "coin-change-permutations-1",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Coin Change - Permutations - 2",
+        "canonicalSlug": "coin-change-permutations-2",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Gold Mine - 2",
+        "canonicalSlug": "gold-mine-2",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Josephus Problem",
+        "canonicalSlug": "josephus-problem",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  },
+  {
+    "dayNumber": 56,
+    "title": "Day 56",
+    "phaseLabel": "Days 50–59: Dynamic programming and advanced backtracking",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Friends Pairing - 2",
+        "canonicalSlug": "friends-pairing-2",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "K-partitions",
+        "canonicalSlug": "k-partitions",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "K Subsets With Equal Sum",
+        "canonicalSlug": "k-subsets-with-equal-sum",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Abbreviation Using Backtracking",
+        "canonicalSlug": "abbreviation-using-backtracking",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Max Score",
+        "canonicalSlug": "max-score",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 57,
+    "title": "Day 57",
+    "phaseLabel": "Days 50–59: Dynamic programming and advanced backtracking",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Solve Sudoku",
+        "canonicalSlug": "sudoku-solver",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Crossword Puzzle",
+        "canonicalSlug": "crossword-puzzle",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Cryptarithmetic",
+        "canonicalSlug": "cryptarithmetic",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      }
+    ]
+  },
+  {
+    "dayNumber": 58,
+    "title": "Day 58",
+    "phaseLabel": "Days 50–59: Dynamic programming and advanced backtracking",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Lexicographical Numbers",
+        "canonicalSlug": "lexicographical-numbers",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "All Palindromic Permutations",
+        "canonicalSlug": "all-palindromic-permutations",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "All Palindromic Partitions",
+        "canonicalSlug": "all-palindromic-partitions",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Pattern Matching",
+        "canonicalSlug": "pattern-matching",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      }
+    ]
+  },
+  {
+    "dayNumber": 59,
+    "title": "Day 59",
+    "phaseLabel": "Days 50–59: Dynamic programming and advanced backtracking",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Word Break - I",
+        "canonicalSlug": "word-break",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Remove Invalid Parenthesis",
+        "canonicalSlug": "remove-invalid-parenthesis",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Tug Of War",
+        "canonicalSlug": "tug-of-war",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Largest Number Possible After At Most K Swaps",
+        "canonicalSlug": "largest-number-possible-after-at-most-k-swaps",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      }
+    ]
+  },
+  {
+    "dayNumber": 60,
+    "title": "Day 60",
+    "phaseLabel": "Days 60–64: Bit manipulation",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Basics Of Bit Manipulation",
+        "canonicalSlug": "basics-of-bit-manipulation",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Print Value Of Rsb Mask",
+        "canonicalSlug": "print-value-of-rsb-mask",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Kernighans Algorithm",
+        "canonicalSlug": "kernighans-algorithm",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Minimum Number Of Software Developers",
+        "canonicalSlug": "minimum-number-of-software-developers",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      }
+    ]
+  },
+  {
+    "dayNumber": 61,
+    "title": "Day 61",
+    "phaseLabel": "Days 60–64: Bit manipulation",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Number Of Valid Words",
+        "canonicalSlug": "number-of-valid-words",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "All Repeating Except One",
+        "canonicalSlug": "all-repeating-except-one",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "All Repeating Except Two",
+        "canonicalSlug": "all-repeating-except-two",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "One Repeating And One Missing",
+        "canonicalSlug": "one-repeating-and-one-missing",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      }
+    ]
+  },
+  {
+    "dayNumber": 62,
+    "title": "Day 62",
+    "phaseLabel": "Days 60–64: Bit manipulation",
+    "isGap": false,
+    "items": [
+      {
+        "title": "All Repeating Three Times Except One",
+        "canonicalSlug": "all-repeating-three-times-except-one",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Triplets - 1",
+        "canonicalSlug": "triplets-1",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Reduce N To 1",
+        "canonicalSlug": "reduce-n-to-1",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Pepcoder And Bits",
+        "canonicalSlug": "pepcoder-and-bits",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      }
+    ]
+  },
+  {
+    "dayNumber": 63,
+    "title": "Day 63",
+    "phaseLabel": "Days 60–64: Bit manipulation",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Xor Of Sum Of All Pairs",
+        "canonicalSlug": "xor-of-sum-of-all-pairs",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Abbreviation 1 - Using Bits",
+        "canonicalSlug": "abbreviation-1-using-bits",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Utf - 8 Encoding",
+        "canonicalSlug": "utf-8-encoding",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Sudoku Using Bit Manipulation",
+        "canonicalSlug": "sudoku-using-bit-manipulation",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Flip Bits To Convert A To B",
+        "canonicalSlug": "flip-bits-to-convert-a-to-b",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 64,
+    "title": "Day 64",
+    "phaseLabel": "Days 60–64: Bit manipulation",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Copy Set Bits In A Range",
+        "canonicalSlug": "copy-set-bits-in-a-range",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Is A Power Of 2",
+        "canonicalSlug": "is-a-power-of-2",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Is A Power Of 4",
+        "canonicalSlug": "is-a-power-of-4",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Solve 7n By 8",
+        "canonicalSlug": "solve-7n-by-8",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Swap All Odd And Even Bits",
+        "canonicalSlug": "swap-all-odd-and-even-bits",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Check Divisibility By 3",
+        "canonicalSlug": "check-divisibility-by-3",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Count Set Bits In First N Natural Numbers",
+        "canonicalSlug": "count-set-bits-in-first-n-natural-numbers",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      }
+    ]
+  },
+  {
+    "dayNumber": 65,
+    "title": "Day 65",
+    "phaseLabel": "Days 65–74: Advanced dynamic programming",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Largest Square Sub-matrix With All 1's",
+        "canonicalSlug": "largest-square-sub-matrix-with-all-1s",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "2 Key Keyboard",
+        "canonicalSlug": "2-key-keyboard",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Longest Increasing Subsequence",
+        "canonicalSlug": "longest-increasing-subsequence",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Print All Longest Increasing Subsequences",
+        "canonicalSlug": "print-all-longest-increasing-subsequences",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Maximum Sum Increasing Subsequence",
+        "canonicalSlug": "maximum-sum-increasing-subsequence",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 66,
+    "title": "Day 66",
+    "phaseLabel": "Days 65–74: Advanced dynamic programming",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Longest Bitonic Subsequence",
+        "canonicalSlug": "longest-bitonic-subsequence",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Maximum Non-overlapping Bridges",
+        "canonicalSlug": "maximum-non-overlapping-bridges",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Russian Doll Envelopes",
+        "canonicalSlug": "russian-doll-envelopes",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Min Squares",
+        "canonicalSlug": "min-squares",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Catalan Number",
+        "canonicalSlug": "catalan-number",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Number Of Bsts",
+        "canonicalSlug": "number-of-bsts",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Count Of Valleys And Mountains",
+        "canonicalSlug": "count-of-valleys-and-mountains",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      }
+    ]
+  },
+  {
+    "dayNumber": 67,
+    "title": "Day 67",
+    "phaseLabel": "Days 65–74: Advanced dynamic programming",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Count Brackets",
+        "canonicalSlug": "count-brackets",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Circle And Chords",
+        "canonicalSlug": "circle-and-chords",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Number Of Ways Of Triangulation",
+        "canonicalSlug": "number-of-ways-of-triangulation",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Catalan Numbers Variation",
+        "canonicalSlug": "catalan-numbers-variation",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Matrix Chain Multiplication",
+        "canonicalSlug": "matrix-chain-multiplication",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 68,
+    "title": "Day 68",
+    "phaseLabel": "Days 65–74: Advanced dynamic programming",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Burst Balloons",
+        "canonicalSlug": "burst-balloons",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Minimum Score Of Triangulation",
+        "canonicalSlug": "minimum-score-of-triangulation",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Boolean Parenthesization",
+        "canonicalSlug": "boolean-parenthesization",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Optimal Binary Search Tree",
+        "canonicalSlug": "optimal-binary-search-tree",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Rod Cutting",
+        "canonicalSlug": "rod-cutting",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Minimum Palindromic Cut",
+        "canonicalSlug": "minimum-palindromic-cut",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  },
+  {
+    "dayNumber": 69,
+    "title": "Day 69",
+    "phaseLabel": "Days 65–74: Advanced dynamic programming",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Longest Common Subsequence",
+        "canonicalSlug": "longest-common-subsequence",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Longest Palindromic Subsequences",
+        "canonicalSlug": "longest-palindromic-subsequences",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Count Palindromic Subsequences",
+        "canonicalSlug": "count-palindromic-subsequences",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Count Palindromic Substrings",
+        "canonicalSlug": "count-palindromic-substrings",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Longest Palindromic Substring",
+        "canonicalSlug": "longest-palindromic-substring",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 70,
+    "title": "Day 70",
+    "phaseLabel": "Days 65–74: Advanced dynamic programming",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Count Distinct Subsequences",
+        "canonicalSlug": "count-distinct-subsequences",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Wildcard Pattern Matching",
+        "canonicalSlug": "wildcard-matching",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Regular Expression Matching",
+        "canonicalSlug": "regular-expression-matching",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Longest Common Substring",
+        "canonicalSlug": "longest-common-substring",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Longest Repeating Subsequence",
+        "canonicalSlug": "longest-repeating-subsequence",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 71,
+    "title": "Day 71",
+    "phaseLabel": "Days 65–74: Advanced dynamic programming",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Edit Distance",
+        "canonicalSlug": "edit-distance",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Minimum Ascii Delete Sum For Two Strings",
+        "canonicalSlug": "minimum-ascii-delete-sum-for-two-strings",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Minimum Cost To Make Two Strings Identical",
+        "canonicalSlug": "minimum-cost-to-make-two-strings-identical",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "K Concatenation",
+        "canonicalSlug": "k-concatenation",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Maximum Sum Subarray With At Least K Elements",
+        "canonicalSlug": "maximum-sum-subarray-with-at-least-k-elements",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 72,
+    "title": "Day 72",
+    "phaseLabel": "Days 65–74: Advanced dynamic programming",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Egg Drop",
+        "canonicalSlug": "egg-drop",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Optimal Strategy For A Game",
+        "canonicalSlug": "optimal-strategy-for-a-game",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Cherry Pickup",
+        "canonicalSlug": "cherry-pickup",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Probability Of Knight In The Chessboard",
+        "canonicalSlug": "probability-of-knight-in-the-chessboard",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Highway Billboard",
+        "canonicalSlug": "highway-billboard",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 73,
+    "title": "Day 73",
+    "phaseLabel": "Days 65–74: Advanced dynamic programming",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Distinct Transformations",
+        "canonicalSlug": "distinct-transformations",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Numeric Keypad",
+        "canonicalSlug": "numeric-keypad",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Maximum Difference Of Zeros And Ones In Binary String",
+        "canonicalSlug": "maximum-difference-of-zeros-and-ones-in-binary-string",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Maximum Sum Of Two Non-overlapping Subarrays",
+        "canonicalSlug": "maximum-sum-of-two-non-overlapping-subarrays",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Maximum Sum Of M Non-overlapping Subarrays",
+        "canonicalSlug": "maximum-sum-of-m-non-overlapping-subarrays",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Arithmetic Slices 1",
+        "canonicalSlug": "arithmetic-slices-1",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Arithmetic Slices 2",
+        "canonicalSlug": "arithmetic-slices-2",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      }
+    ]
+  },
+  {
+    "dayNumber": 74,
+    "title": "Day 74",
+    "phaseLabel": "Days 65–74: Advanced dynamic programming",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Word Break",
+        "canonicalSlug": "word-break",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Temple Offerings",
+        "canonicalSlug": "temple-offerings",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Minimum Insertions To Make Palindrome",
+        "canonicalSlug": "minimum-insertions-to-make-palindrome",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Ugly Number",
+        "canonicalSlug": "ugly-number",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Super Ugly Number",
+        "canonicalSlug": "super-ugly-number",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Frog Jump",
+        "canonicalSlug": "frog-jump",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Interleaving Of Two Strings",
+        "canonicalSlug": "interleaving-of-two-strings",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      }
+    ]
+  },
+  {
+    "dayNumber": 75,
+    "title": "Day 75",
+    "phaseLabel": "Days 75–81: Advanced graph algorithms",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Coloring A Border",
+        "canonicalSlug": "coloring-a-border",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Number Of Enclaves",
+        "canonicalSlug": "number-of-enclaves",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Number Of Distinct Island",
+        "canonicalSlug": "number-of-distinct-island",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Zero One Matrix",
+        "canonicalSlug": "zero-one-matrix",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Rotting Oranges",
+        "canonicalSlug": "rotting-oranges",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 76,
+    "title": "Day 76",
+    "phaseLabel": "Days 75–81: Advanced graph algorithms",
+    "isGap": false,
+    "items": [
+      {
+        "title": "As Far From Land As Possible",
+        "canonicalSlug": "as-far-from-land-as-possible",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Shortest Bridge",
+        "canonicalSlug": "shortest-bridge",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Bus Routes",
+        "canonicalSlug": "bus-routes",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Sliding Puzzle",
+        "canonicalSlug": "sliding-puzzle",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Minimum Number Of Swaps Required To Sort An Array",
+        "canonicalSlug": "minimum-number-of-swaps-required-to-sort-an-array",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 77,
+    "title": "Day 77",
+    "phaseLabel": "Days 75–81: Advanced graph algorithms",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Pepcoder And Reversing",
+        "canonicalSlug": "pepcoder-and-reversing",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Alien Dictionary",
+        "canonicalSlug": "alien-dictionary",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Kruskal Algorithm",
+        "canonicalSlug": "kruskal-algorithm",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Optimize Water Distribution",
+        "canonicalSlug": "optimize-water-distribution",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Minimum Cost To Connect All Cities",
+        "canonicalSlug": "minimum-cost-to-connect-all-cities",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 78,
+    "title": "Day 78",
+    "phaseLabel": "Days 75–81: Advanced graph algorithms",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Bellman Ford",
+        "canonicalSlug": "bellman-ford",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Negative Weight Cycle Detection",
+        "canonicalSlug": "negative-weight-cycle-detection",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Kosaraju Algorithm",
+        "canonicalSlug": "kosaraju-algorithm",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Mother Vertex",
+        "canonicalSlug": "mother-vertex",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Articulation Point",
+        "canonicalSlug": "articulation-point",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 79,
+    "title": "Day 79 — Documented Source Gap",
+    "phaseLabel": "Days 75–81: Advanced graph algorithms",
+    "isGap": true,
+    "items": []
+  },
+  {
+    "dayNumber": 80,
+    "title": "Day 80",
+    "phaseLabel": "Days 75–81: Advanced graph algorithms",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Critical Connection",
+        "canonicalSlug": "critical-connection",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Remove Max Number Of Edges To Keep Graph Fully Traversable",
+        "canonicalSlug": "remove-max-number-of-edges-to-keep-graph-fully-traversable",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Number Of Island 2",
+        "canonicalSlug": "number-of-island-2",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Reconstruct Itinerary",
+        "canonicalSlug": "reconstruct-itinerary",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Rank Transform Of A Matrix",
+        "canonicalSlug": "rank-transform-of-a-matrix",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 81,
+    "title": "Day 81",
+    "phaseLabel": "Days 75–81: Advanced graph algorithms",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Accounts Merge",
+        "canonicalSlug": "accounts-merge",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Minimize Malware Spread",
+        "canonicalSlug": "minimize-malware-spread",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Minimize Malware Spread 2",
+        "canonicalSlug": "minimize-malware-spread-2",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Redundant Connection",
+        "canonicalSlug": "redundant-connection",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Minimize Hamming Distance After Swap Operations",
+        "canonicalSlug": "minimize-hamming-distance-after-swap-operations",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      }
+    ]
+  },
+  {
+    "dayNumber": 82,
+    "title": "Day 82",
+    "phaseLabel": "Days 82–89: Interview problem patterns and advanced array algorithms",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Range Addition",
+        "canonicalSlug": "range-addition",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Container With Most Water",
+        "canonicalSlug": "container-with-most-water",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Majority Element - I",
+        "canonicalSlug": "majority-element-i",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Majority Elements - II",
+        "canonicalSlug": "majority-elements-ii",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Majority Element General",
+        "canonicalSlug": "majority-element-general",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Product Of Array Except Itself Without Using Division Operator",
+        "canonicalSlug": "product-of-array-except-itself-without-using-division-operator",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Partition Labels",
+        "canonicalSlug": "partition-labels",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      }
+    ]
+  },
+  {
+    "dayNumber": 83,
+    "title": "Day 83",
+    "phaseLabel": "Days 82–89: Interview problem patterns and advanced array algorithms",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Max Chunks To Make Array Sorted",
+        "canonicalSlug": "max-chunks-to-make-array-sorted",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Max Chunks To Make Array Sorted 2",
+        "canonicalSlug": "max-chunks-to-make-array-sorted-2",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Min Jumps With +i -i Moves",
+        "canonicalSlug": "min-jumps-with-i-i-moves",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Sort Array By Parity",
+        "canonicalSlug": "sort-array-by-parity",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Best Meeting Point",
+        "canonicalSlug": "best-meeting-point",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Sieve Of Eratosthenes",
+        "canonicalSlug": "sieve-of-eratosthenes",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Segmented Sieve",
+        "canonicalSlug": "segmented-sieve",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      }
+    ]
+  },
+  {
+    "dayNumber": 84,
+    "title": "Day 84",
+    "phaseLabel": "Days 82–89: Interview problem patterns and advanced array algorithms",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Shortest Unsorted Continuous Subarray",
+        "canonicalSlug": "shortest-unsorted-continuous-subarray",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Wiggle Sort 1",
+        "canonicalSlug": "wiggle-sort-1",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Wiggle Sort 2",
+        "canonicalSlug": "wiggle-sort-2",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Add Strings",
+        "canonicalSlug": "add-strings",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Multiply Strings",
+        "canonicalSlug": "multiply-strings",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Complex Number Multiplication",
+        "canonicalSlug": "complex-number-multiplication",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Valid Palindrome 2",
+        "canonicalSlug": "valid-palindrome-ii",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      },
+      {
+        "title": "Car Fleet",
+        "canonicalSlug": "car-fleet",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 8
+      }
+    ]
+  },
+  {
+    "dayNumber": 85,
+    "title": "Day 85",
+    "phaseLabel": "Days 82–89: Interview problem patterns and advanced array algorithms",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Number Of Subarrays With Bounded Maximum",
+        "canonicalSlug": "number-of-subarrays-with-bounded-maximum",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Maximum Swap",
+        "canonicalSlug": "maximum-swap",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Smallest Range Covering Elements From K Lists",
+        "canonicalSlug": "smallest-range-covering-k-lists",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "2 Sum - Target Sum Unique Pairs",
+        "canonicalSlug": "2-sum-target-sum-unique-pairs",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "3 Sum - Target Sum Unique Triplet",
+        "canonicalSlug": "3-sum-target-sum-unique-triplet",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "4 Sum - Target Sum With Unique Quadruple",
+        "canonicalSlug": "4-sum-target-sum-with-unique-quadruple",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "K Sum - Target Sum Unique Set",
+        "canonicalSlug": "k-sum-target-sum-unique-set",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      }
+    ]
+  },
+  {
+    "dayNumber": 86,
+    "title": "Day 86",
+    "phaseLabel": "Days 82–89: Interview problem patterns and advanced array algorithms",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Consecutive Numbers Sum",
+        "canonicalSlug": "consecutive-numbers-sum",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Push Dominoes",
+        "canonicalSlug": "push-dominoes",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Maximum Product Subarray",
+        "canonicalSlug": "maximum-product-subarray",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Sum Of Subsequence Widths",
+        "canonicalSlug": "sum-of-subsequence-widths",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Construct Target Array With Multiple Sums",
+        "canonicalSlug": "construct-target-array-with-multiple-sums",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Furthest Building You Can Reach",
+        "canonicalSlug": "furthest-building-you-can-reach",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Where Will The Ball Fall",
+        "canonicalSlug": "where-will-the-ball-fall",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      },
+      {
+        "title": "Design Tic-tac-toe",
+        "canonicalSlug": "design-tic-tac-toe",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 8
+      }
+    ]
+  },
+  {
+    "dayNumber": 87,
+    "title": "Day 87",
+    "phaseLabel": "Days 82–89: Interview problem patterns and advanced array algorithms",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Largest Multiple Of Three",
+        "canonicalSlug": "largest-multiple-of-three",
+        "difficulty": "HARD",
+        "sourceDifficultyRaw": "Hard",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Battleship In Board",
+        "canonicalSlug": "battleship-in-board",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Merge Intervals",
+        "canonicalSlug": "merge-intervals",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Minimum Number Of Platform",
+        "canonicalSlug": "minimum-number-of-platform",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Meeting Rooms I",
+        "canonicalSlug": "meeting-rooms-i",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Meeting Rooms II",
+        "canonicalSlug": "meeting-rooms-ii",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Insert Intervals",
+        "canonicalSlug": "insert-interval",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      }
+    ]
+  },
+  {
+    "dayNumber": 88,
+    "title": "Day 88",
+    "phaseLabel": "Days 82–89: Interview problem patterns and advanced array algorithms",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Find Minimum Number Of Arrows Needed To Burst Balloon",
+        "canonicalSlug": "find-minimum-number-of-arrows-needed-to-burst-balloon",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Car Pooling",
+        "canonicalSlug": "car-pooling",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Min Len Of String After Removing Similar Ends",
+        "canonicalSlug": "min-len-of-string-after-removing-similar-ends",
+        "difficulty": "MEDIUM",
+        "sourceDifficultyRaw": "Medium",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Number Of Sub-arrays With Odd Sum",
+        "canonicalSlug": "number-of-sub-arrays-with-odd-sum",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "Top K Frequent Elements",
+        "canonicalSlug": "top-k-frequent-elements",
+        "difficulty": "EASY",
+        "sourceDifficultyRaw": "Easy",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Word Search",
+        "canonicalSlug": "word-search",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      },
+      {
+        "title": "Find K Closest Elements",
+        "canonicalSlug": "find-k-closest-elements",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 7
+      },
+      {
+        "title": "Count Inversions",
+        "canonicalSlug": "count-inversions",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 8
+      }
+    ]
+  },
+  {
+    "dayNumber": 89,
+    "title": "Day 89",
+    "phaseLabel": "Days 82–89: Interview problem patterns and advanced array algorithms",
+    "isGap": false,
+    "items": [
+      {
+        "title": "Search In Rotated Sorted Array",
+        "canonicalSlug": "search-in-rotated-sorted-array",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 1
+      },
+      {
+        "title": "Median Of Two Sorted Arrays",
+        "canonicalSlug": "median-of-two-sorted-arrays",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 2
+      },
+      {
+        "title": "Chocolate Distribution",
+        "canonicalSlug": "chocolate-distribution",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 3
+      },
+      {
+        "title": "Sequential Digits",
+        "canonicalSlug": "sequential-digits",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 4
+      },
+      {
+        "title": "K-th Smallest Prime Fraction",
+        "canonicalSlug": "k-th-smallest-prime-fraction",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 5
+      },
+      {
+        "title": "Pancake Sorting",
+        "canonicalSlug": "pancake-sorting",
+        "difficulty": "UNKNOWN",
+        "itemType": "PROBLEM",
+        "orderIndex": 6
+      }
+    ]
+  }
+]

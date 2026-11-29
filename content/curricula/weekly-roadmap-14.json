@@ -1,0 +1,141 @@
+[
+  {
+    "weekNumber": 1,
+    "title": "Week 1: Two Pointers & Fast/Slow Pointers",
+    "description": "Linear pointer convergence, cycle detection, and linked list middle/palindrome patterns.",
+    "patternNumbers": [
+      1,
+      2
+    ],
+    "isSupplemental": false
+  },
+  {
+    "weekNumber": 2,
+    "title": "Week 2: Sliding Window & Merge Intervals",
+    "description": "Dynamic/fixed contiguous windows and overlapping interval merging.",
+    "patternNumbers": [
+      3,
+      4
+    ],
+    "isSupplemental": false
+  },
+  {
+    "weekNumber": 3,
+    "title": "Week 3: Cyclic Sort & Linked List Reversal",
+    "description": "In-place index placement for 1..N ranges and pointer reversal without extra memory.",
+    "patternNumbers": [
+      5,
+      6
+    ],
+    "isSupplemental": false
+  },
+  {
+    "weekNumber": 4,
+    "title": "Week 4: Stack & Monotonic Stack",
+    "description": "LIFO state tracking and next-greater/smaller monotonic invariants.",
+    "patternNumbers": [
+      7,
+      8
+    ],
+    "isSupplemental": false
+  },
+  {
+    "weekNumber": 5,
+    "title": "Week 5: Hash Maps & Tree BFS",
+    "description": "O(1) frequency/index indexing and level-order breadth-first tree traversals.",
+    "patternNumbers": [
+      9,
+      10
+    ],
+    "isSupplemental": false
+  },
+  {
+    "weekNumber": 6,
+    "title": "Week 6: Tree DFS & Graphs",
+    "description": "Recursive path decompositions and foundational graph DFS/BFS connectivity.",
+    "patternNumbers": [
+      11,
+      12
+    ],
+    "isSupplemental": false
+  },
+  {
+    "weekNumber": 7,
+    "title": "Week 7: Island Pattern & Two Heaps",
+    "description": "2D grid flood fill/traversal and dual-heap streaming median balance.",
+    "patternNumbers": [
+      13,
+      14
+    ],
+    "isSupplemental": false
+  },
+  {
+    "weekNumber": 8,
+    "title": "Week 8: Subsets & Modified Binary Search",
+    "description": "Decision-tree subset/permutation branching and monotonic binary search variants.",
+    "patternNumbers": [
+      15,
+      16
+    ],
+    "isSupplemental": false
+  },
+  {
+    "weekNumber": 9,
+    "title": "Week 9: Bitwise XOR & Top K Elements",
+    "description": "Bitwise cancellation invariants and size-K heap selection.",
+    "patternNumbers": [
+      17,
+      18
+    ],
+    "isSupplemental": false
+  },
+  {
+    "weekNumber": 10,
+    "title": "Week 10: K-way Merge & Greedy",
+    "description": "Multi-stream heap merging and provably optimal local greedy choices.",
+    "patternNumbers": [
+      19,
+      20
+    ],
+    "isSupplemental": false
+  },
+  {
+    "weekNumber": 11,
+    "title": "Week 11: 0/1 Knapsack & Backtracking",
+    "description": "Subset-choice dynamic programming and constrained combinatorial search.",
+    "patternNumbers": [
+      21,
+      22
+    ],
+    "isSupplemental": false
+  },
+  {
+    "weekNumber": 12,
+    "title": "Week 12: Trie & Topological Sort",
+    "description": "Prefix tree indexing and DAG dependency ordering via Kahn BFS/DFS.",
+    "patternNumbers": [
+      23,
+      24
+    ],
+    "isSupplemental": false
+  },
+  {
+    "weekNumber": 13,
+    "title": "Week 13: Union Find, Ordered Set & Multi-thread",
+    "description": "Disjoint-set connectivity, balanced ordered sets, and concurrency supplementary drills.",
+    "patternNumbers": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "isSupplemental": false
+  },
+  {
+    "weekNumber": 14,
+    "title": "Week 14: Consolidation, Revision & Mock Interviews (Abhyas Recommended)",
+    "description": "Supplementary Abhyas-created consolidation week for blind pattern recognition, spaced retention, and timed mock interviews.",
+    "patternNumbers": [],
+    "isSupplemental": true
+  }
+]

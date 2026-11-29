@@ -1,0 +1,158 @@
+@import "tailwindcss";
+@import "../../../packages/design-tokens/src/tokens.css";
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: var(--ab-font-sans);
+  background-color: var(--ab-bg-canvas);
+  color: var(--ab-text-primary);
+  overflow-x: clip;
+}
+
+code,
+pre,
+.font-mono {
+  font-family: var(--ab-font-mono);
+}
+
+/* Scroll containment for native modal dialogs (per modern-web-guidance) */
+dialog:modal {
+  overscroll-behavior: contain;
+  background-color: var(--ab-bg-surface);
+  color: var(--ab-text-primary);
+  border: 1px solid var(--ab-border);
+  border-radius: var(--ab-radius-lg);
+  box-shadow: var(--ab-shadow-md);
+  padding: 0;
+  max-width: min(720px, calc(100vw - 2rem));
+  width: 100%;
+}
+
+dialog::backdrop {
+  background: rgba(9, 11, 15, 0.6);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Crisp engineering UI primitives */
+.ab-card {
+  background-color: var(--ab-bg-surface);
+  border: 1px solid var(--ab-border);
+  border-radius: var(--ab-radius-md);
+}
+
+.ab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  padding: 0.42rem 0.78rem;
+  border-radius: var(--ab-radius-md);
+  border: 1px solid var(--ab-border);
+  background-color: var(--ab-bg-surface);
+  color: var(--ab-text-primary);
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.ab-btn:hover:not(:disabled) {
+  background-color: var(--ab-bg-subtle);
+  border-color: var(--ab-border-strong);
+}
+
+.ab-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ab-btn-primary {
+  background-color: var(--ab-accent);
+  border-color: var(--ab-accent);
+  color: var(--ab-accent-text);
+}
+
+.ab-btn-primary:hover:not(:disabled) {
+  filter: brightness(1.06);
+  background-color: var(--ab-accent);
+  border-color: var(--ab-accent);
+}
+
+.ab-input {
+  width: 100%;
+  font-size: 0.875rem;
+  padding: 0.45rem 0.65rem;
+  border-radius: var(--ab-radius-md);
+  border: 1px solid var(--ab-border);
+  background-color: var(--ab-bg-canvas);
+  color: var(--ab-text-primary);
+}
+
+.ab-input:focus {
+  outline: 2px solid var(--ab-accent);
+  outline-offset: -1px;
+}
+
+/* Responsive accessible data tables */
+.ab-table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+}
+
+.ab-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+
+.ab-table th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--ab-text-secondary);
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--ab-border);
+  background-color: var(--ab-bg-subtle);
+  white-space: nowrap;
+}
+
+.ab-table td {
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--ab-border);
+  vertical-align: middle;
+}
+
+.ab-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  padding: 0.12rem 0.45rem;
+  border-radius: 4px;
+  border: 1px solid var(--ab-border);
+  background-color: var(--ab-bg-subtle);
+  color: var(--ab-text-secondary);
+  white-space: nowrap;
+}
+
+.ab-badge-emerald {
+  background-color: var(--ab-emerald-bg);
+  color: var(--ab-emerald);
+  border-color: transparent;
+}
+
+.ab-badge-amber {
+  background-color: var(--ab-amber-bg);
+  color: var(--ab-amber);
+  border-color: transparent;
+}
+
+.ab-badge-red {
+  background-color: var(--ab-red-bg);
+  color: var(--ab-red);
+  border-color: transparent;
+}

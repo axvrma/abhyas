@@ -1,0 +1,92 @@
+{
+  "sourceEntries": 690,
+  "canonicalProblems": 634,
+  "mergedDuplicates": 56,
+  "unresolvedRecords": 9,
+  "missingUrls": 473,
+  "sourceInconsistencies": [
+    "Source A row 115: Day 17 header shares row with problem \"Postfix evaluations and conversions\" — normalized cleanly.",
+    "Source A row 368: Day 49 header shares row with problem \"Is Graph Bipartite Easy\" — normalized cleanly.",
+    "Source A: Day 79 is missing from the supplied spreadsheet export — preserved as an editable gap.",
+    "Source B Pattern 1 (Two Pointers): \"Remove Duplicates\" lists 5 distinct LeetCode links on one row.",
+    "Source B Pattern 7 (Stack): \"Next Greater Element\" lists 3 distinct LeetCode links on one row.",
+    "Source B Pattern 8 (Monotonic Stack): \"Next Greater Element\" lists 3 distinct LeetCode links on one row.",
+    "Source B Pattern 13 (Island / Matrix Traversal): \"Problem Challenge 1\" has no descriptive title in source.",
+    "Source B Pattern 13 (Island / Matrix Traversal): \"Problem Challenge 2\" has no descriptive title in source.",
+    "Source B Pattern 13 (Island / Matrix Traversal): \"Problem Challenge 3\" has no descriptive title in source.",
+    "Source B Pattern 22 (Backtracking): \"Combination Sum\" lists 4 distinct LeetCode links on one row.",
+    "Source B Pattern 22 (Backtracking): \"Word Search\" lists 2 distinct LeetCode links on one row.",
+    "Source B Pattern 25 (Union Find): \"Redundant Connection\" lists 2 distinct LeetCode links on one row.",
+    "Source B Pattern 26 (Ordered Set): \"My Calendar I\" lists 3 distinct LeetCode links on one row.",
+    "Source B introduction references \"16 patterns\" historically, whereas 28 numbered categories exist; all 28 are imported and 27–28 are flagged as supplementary.",
+    "Source C roadmap lists 13 documented weeks; Week 14 is explicitly flagged as an Abhyas-created consolidation & mock interview week.",
+    "Source F (user personal 24-concept list & videos) is not locally supplied and remains open for user import."
+  ],
+  "proposedMappings": [
+    {
+      "sourceTitle": "Remove Duplicates",
+      "source": "Source B Pattern 1",
+      "proposedCanonicalSlug": "remove-duplicates",
+      "reason": "Generic challenge label or multiple external URLs in source row."
+    },
+    {
+      "sourceTitle": "Next Greater Element",
+      "source": "Source B Pattern 7",
+      "proposedCanonicalSlug": "next-greater-element",
+      "reason": "Generic challenge label or multiple external URLs in source row."
+    },
+    {
+      "sourceTitle": "Next Greater Element",
+      "source": "Source B Pattern 8",
+      "proposedCanonicalSlug": "next-greater-element",
+      "reason": "Generic challenge label or multiple external URLs in source row."
+    },
+    {
+      "sourceTitle": "Island / Matrix Traversal: Problem Challenge 1",
+      "source": "Source B Pattern 13",
+      "proposedCanonicalSlug": "island-matrix-traversal-challenge-6",
+      "reason": "Generic challenge label or multiple external URLs in source row."
+    },
+    {
+      "sourceTitle": "Island / Matrix Traversal: Problem Challenge 2",
+      "source": "Source B Pattern 13",
+      "proposedCanonicalSlug": "island-matrix-traversal-challenge-7",
+      "reason": "Generic challenge label or multiple external URLs in source row."
+    },
+    {
+      "sourceTitle": "Island / Matrix Traversal: Problem Challenge 3",
+      "source": "Source B Pattern 13",
+      "proposedCanonicalSlug": "island-matrix-traversal-challenge-8",
+      "reason": "Generic challenge label or multiple external URLs in source row."
+    },
+    {
+      "sourceTitle": "Combination Sum",
+      "source": "Source B Pattern 22",
+      "proposedCanonicalSlug": "combination-sum",
+      "reason": "Generic challenge label or multiple external URLs in source row."
+    },
+    {
+      "sourceTitle": "Word Search",
+      "source": "Source B Pattern 22",
+      "proposedCanonicalSlug": "word-search",
+      "reason": "Generic challenge label or multiple external URLs in source row."
+    },
+    {
+      "sourceTitle": "Redundant Connection",
+      "source": "Source B Pattern 25",
+      "proposedCanonicalSlug": "redundant-connection",
+      "reason": "Generic challenge label or multiple external URLs in source row."
+    },
+    {
+      "sourceTitle": "My Calendar I",
+      "source": "Source B Pattern 26",
+      "proposedCanonicalSlug": "my-calendar-i",
+      "reason": "Generic challenge label or multiple external URLs in source row."
+    }
+  ],
+  "gaps": [
+    "Day 79 missing from Source A curriculum.",
+    "Source F personal 24-concept list and videos not supplied initially.",
+    "473 canonical problems currently have no external URL in the supplied sources."
+  ]
+}

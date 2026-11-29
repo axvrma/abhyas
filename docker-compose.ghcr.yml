@@ -1,0 +1,32 @@
+services:
+  abhyas:
+    image: ghcr.io/axvrma/abhyas:${ABHYAS_TAG:-1.0.0}
+    container_name: abhyas
+    restart: unless-stopped
+    ports:
+      - "${ABHYAS_HOST_PORT:-8460}:8080"
+    environment:
+      NODE_ENV: production
+      PORT: 8080
+      TZ: ${TZ:-Asia/Kolkata}
+      APP_ORIGIN: ${APP_ORIGIN:-https://abhyas.axvrma.com}
+      DATABASE_URL: "file:/app/data/abhyas.db"
+      DATA_DIR: /app/data
+      BACKUP_DIR: /app/backups
+      UPLOADS_DIR: /app/data/uploads
+      SESSION_SECRET: ${SESSION_SECRET:?Set a strong random 64-char SESSION_SECRET}
+      COOKIE_SECURE: ${COOKIE_SECURE:-true}
+      TRUST_PROXY: ${TRUST_PROXY:-true}
+    volumes:
+      - ${ABHYAS_DATA_PATH:-/opt/abhyas/data}:/app/data
+      - ${ABHYAS_BACKUP_PATH:-/opt/abhyas/backups}:/app/backups
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
