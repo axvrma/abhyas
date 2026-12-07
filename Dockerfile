@@ -35,25 +35,25 @@ ENV DATABASE_URL="file:/app/data/abhyas.db"
 
 RUN apt-get update && apt-get install -y --no-install-recommends tini curl && rm -rf /var/lib/apt/lists/*
 
-# Create non-root user
-RUN groupadd -r abhyas && useradd -r -g abhyas -u 1001 abhyas
-
-WORKDIR /app
-COPY --from=builder /app/package.json /app/pnpm-workspace.yaml /app/pnpm-lock.yaml ./
-COPY --from=builder /app/node_modules ./node_modules
-COPY --from=builder /app/packages ./packages
-COPY --from=builder /app/apps/api/package.json ./apps/api/package.json
-COPY --from=builder /app/apps/api/node_modules ./apps/api/node_modules
-COPY --from=builder /app/apps/api/dist ./apps/api/dist
-COPY --from=builder /app/apps/web/dist/web/browser ./apps/api/public-web
-COPY --from=builder /app/prisma ./prisma
-COPY --from=builder /app/source-material ./source-material
-COPY --from=builder /app/dist-seed ./dist-seed
-COPY infrastructure/docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
-
-RUN chmod +x /usr/local/bin/docker-entrypoint.sh \
+# Create non-root user and empty writable directories before copying files
+RUN groupadd -r abhyas && useradd -r -g abhyas -u 1001 abhyas \
   && mkdir -p /app/data/uploads /app/backups /app/content \
   && chown -R abhyas:abhyas /app
+
+WORKDIR /app
+COPY --chown=abhyas:abhyas --from=builder /app/package.json /app/pnpm-workspace.yaml /app/pnpm-lock.yaml ./
+COPY --chown=abhyas:abhyas --from=builder /app/node_modules ./node_modules
+COPY --chown=abhyas:abhyas --from=builder /app/packages ./packages
+COPY --chown=abhyas:abhyas --from=builder /app/apps/api/package.json ./apps/api/package.json
+COPY --chown=abhyas:abhyas --from=builder /app/apps/api/node_modules ./apps/api/node_modules
+COPY --chown=abhyas:abhyas --from=builder /app/apps/api/dist ./apps/api/dist
+COPY --chown=abhyas:abhyas --from=builder /app/apps/web/dist/web/browser ./apps/api/public-web
+COPY --chown=abhyas:abhyas --from=builder /app/prisma ./prisma
+COPY --chown=abhyas:abhyas --from=builder /app/source-material ./source-material
+COPY --chown=abhyas:abhyas --from=builder /app/dist-seed ./dist-seed
+COPY infrastructure/docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
+
+RUN chmod +x /usr/local/bin/docker-entrypoint.sh
 
 USER abhyas
 EXPOSE 8080
