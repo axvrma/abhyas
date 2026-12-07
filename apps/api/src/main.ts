@@ -22,6 +22,10 @@ async function bootstrap() {
     expressApp.set('trust proxy', 1);
   }
 
+  const isHttps =
+    process.env.COOKIE_SECURE === 'true' ||
+    (process.env.APP_ORIGIN ?? '').startsWith('https://');
+
   app.use(cookieParser());
   app.use(
     helmet({
@@ -35,8 +39,10 @@ async function bootstrap() {
           imgSrc: ["'self'", 'data:', 'blob:', 'https://i.ytimg.com'],
           frameSrc: ["'self'", 'https://www.youtube.com', 'https://www.youtube-nocookie.com'],
           connectSrc: ["'self'"],
+          upgradeInsecureRequests: isHttps ? [] : null,
         },
       },
+      hsts: isHttps ? undefined : false,
       crossOriginEmbedderPolicy: false,
     }),
   );
