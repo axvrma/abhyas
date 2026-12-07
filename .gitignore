@@ -1,9 +1,9 @@
 node_modules/
 dist/
 .angular/
-tmp/
-data/
-backups/
+/tmp/
+/data/
+/backups/
 *.db
 *.db-wal
 *.db-shm

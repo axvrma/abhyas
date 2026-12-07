@@ -48,6 +48,7 @@
     ]
   },
   "dependencies": {
+    "@abhyas/content-importer": "workspace:*",
     "@prisma/client": "6.19.3"
   }
 }

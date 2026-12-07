@@ -19,7 +19,8 @@ RUN npx prisma generate --schema=prisma/schema.prisma
 RUN pnpm --filter @abhyas/web build
 RUN pnpm --filter @abhyas/api build
 # Compile seed script to JS for fast production startup without tsx
-RUN npx tsc prisma/seed.ts --outDir dist-seed --module NodeNext --moduleResolution NodeNext --target ES2023 --esModuleInterop --skipLibCheck
+RUN npx tsc prisma/seed.ts --outDir dist-seed --module ES2022 --moduleResolution bundler --target ES2023 --esModuleInterop --skipLibCheck --typeRoots ./apps/api/node_modules/@types \
+  && printf '{"type":"module"}\n' > dist-seed/package.json
 
 # Stage 2: Production runtime image
 FROM node:24-bookworm-slim AS runner

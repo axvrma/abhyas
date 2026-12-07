@@ -4,8 +4,8 @@ dist/
 **/dist/
 .angular/
 **/.angular/
-data/
-backups/
+/data/
+/backups/
 *.db
 *.db-wal
 *.db-shm

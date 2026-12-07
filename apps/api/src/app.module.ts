@@ -31,6 +31,7 @@ function resolveWebDistDir(): string | null {
   const candidates = [
     resolve(process.cwd(), 'apps/web/dist/web/browser'),
     resolve(process.cwd(), '../web/dist/web/browser'),
+    resolve(process.cwd(), 'apps/api/public-web'),
     resolve(process.cwd(), 'public-web'),
   ];
   return candidates.find((p) => existsSync(p)) ?? null;
